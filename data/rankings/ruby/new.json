@@ -1,7 +1,7 @@
 {
   "categoryId": "ruby",
   "window": "new",
-  "updatedAt": "2026-11-28T04:45:27.175Z",
+  "updatedAt": "2026-11-28T18:58:49.950Z",
   "totalFetched": 16,
   "items": [
     {
@@ -31,7 +31,7 @@
       "language": "Ruby",
       "topics": [],
       "license": "MIT",
-      "stars": 269,
+      "stars": 274,
       "forks": 58,
       "createdAt": "2026-11-04T02:25:54Z",
       "pushedAt": "2026-11-08T15:21:34Z",
@@ -131,10 +131,10 @@
         "unsigned-apps"
       ],
       "license": "BSD-2-Clause",
-      "stars": 98,
+      "stars": 99,
       "forks": 44,
       "createdAt": "2026-09-16T13:59:49Z",
-      "pushedAt": "2026-11-28T03:51:34Z",
+      "pushedAt": "2026-11-28T17:52:26Z",
       "archived": false,
       "rank": 6,
       "rankDelta": null,
@@ -240,7 +240,7 @@
         "xterm"
       ],
       "license": "MIT",
-      "stars": 62,
+      "stars": 64,
       "forks": 0,
       "createdAt": "2026-11-20T23:24:07Z",
       "pushedAt": "2026-11-28T01:30:19Z",

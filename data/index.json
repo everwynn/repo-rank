@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T04:45:27.175Z",
+  "updatedAt": "2026-11-28T18:58:49.950Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -120,15 +120,15 @@
     },
     "audio-processing": {
       "total": 100,
-      "new": 17
+      "new": 16
     },
     "podcast": {
       "total": 100,
-      "new": 13
+      "new": 11
     },
     "music": {
       "total": 100,
-      "new": 95
+      "new": 94
     },
     "mcp": {
       "total": 100,

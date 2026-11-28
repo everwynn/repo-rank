@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T04:45:27.175Z",
+  "updatedAt": "2026-11-28T18:58:49.950Z",
   "queries": [
     {
       "categoryId": "go",
@@ -590,24 +590,24 @@
       "window": "new",
       "query": "topic:text-to-speech created:>2026-08-30 stars:>=50",
       "status": "ok",
-      "fetched": 72,
-      "kept": 72
+      "fetched": 73,
+      "kept": 73
     },
     {
       "categoryId": "tts",
       "window": "new",
       "query": "topic:tts created:>2026-08-30 stars:>=50",
       "status": "ok",
-      "fetched": 61,
-      "kept": 61
+      "fetched": 54,
+      "kept": 54
     },
     {
       "categoryId": "tts",
       "window": "new",
       "query": "topic:speech-synthesis created:>2026-08-30 stars:>=50",
       "status": "ok",
-      "fetched": 13,
-      "kept": 13
+      "fetched": 14,
+      "kept": 14
     },
     {
       "categoryId": "audio-processing",
@@ -638,8 +638,8 @@
       "window": "new",
       "query": "topic:audio-processing created:>2026-08-30 stars:>=50",
       "status": "ok",
-      "fetched": 9,
-      "kept": 9
+      "fetched": 8,
+      "kept": 8
     },
     {
       "categoryId": "audio-processing",
@@ -670,8 +670,8 @@
       "window": "total",
       "query": "topic:podcast-client",
       "status": "ok",
-      "fetched": 73,
-      "kept": 73
+      "fetched": 72,
+      "kept": 72
     },
     {
       "categoryId": "podcast",
@@ -686,8 +686,8 @@
       "window": "new",
       "query": "topic:podcast created:>2026-08-30 stars:>=50",
       "status": "ok",
-      "fetched": 13,
-      "kept": 13
+      "fetched": 11,
+      "kept": 11
     },
     {
       "categoryId": "podcast",
@@ -734,8 +734,8 @@
       "window": "new",
       "query": "topic:spotify created:>2026-08-30 stars:>=50",
       "status": "ok",
-      "fetched": 43,
-      "kept": 43
+      "fetched": 42,
+      "kept": 42
     },
     {
       "categoryId": "mcp",
@@ -846,8 +846,8 @@
       "window": "new",
       "query": "topic:llm-agent created:>2026-08-30 stars:>=50",
       "status": "ok",
-      "fetched": 26,
-      "kept": 26
+      "fetched": 28,
+      "kept": 28
     },
     {
       "categoryId": "agent-tools",
@@ -862,8 +862,8 @@
       "window": "new",
       "query": "topic:agentic-ai created:>2026-08-30 stars:>=50",
       "status": "ok",
-      "fetched": 97,
-      "kept": 97
+      "fetched": 98,
+      "kept": 98
     }
   ]
 }
