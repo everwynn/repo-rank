@@ -1,7 +1,7 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-11-28T18:58:49.950Z",
+  "updatedAt": "2026-11-29T03:46:50.146Z",
   "totalFetched": 13,
   "items": [
     {
@@ -26,9 +26,9 @@
       ],
       "license": "GPL-3.0",
       "stars": 1812,
-      "forks": 277,
+      "forks": 278,
       "createdAt": "2026-09-01T18:58:43Z",
-      "pushedAt": "2026-11-28T14:38:17Z",
+      "pushedAt": "2026-11-29T03:43:45Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,
@@ -54,8 +54,8 @@
         "workbuddy"
       ],
       "license": "MIT",
-      "stars": 1501,
-      "forks": 145,
+      "stars": 1502,
+      "forks": 146,
       "createdAt": "2026-09-08T07:48:21Z",
       "pushedAt": "2026-10-19T16:34:57Z",
       "archived": false,
@@ -75,8 +75,8 @@
         "ebook"
       ],
       "license": "GPL-3.0",
-      "stars": 429,
-      "forks": 23,
+      "stars": 430,
+      "forks": 24,
       "createdAt": "2026-11-08T09:56:44Z",
       "pushedAt": "2026-11-28T11:43:30Z",
       "archived": false,
@@ -171,8 +171,8 @@
         "rapidocr"
       ],
       "license": "MIT",
-      "stars": 131,
-      "forks": 29,
+      "stars": 137,
+      "forks": 30,
       "createdAt": "2026-11-20T15:26:07Z",
       "pushedAt": "2026-11-27T12:13:42Z",
       "archived": false,
