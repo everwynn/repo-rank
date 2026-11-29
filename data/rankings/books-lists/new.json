@@ -1,7 +1,7 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-11-29T03:46:50.146Z",
+  "updatedAt": "2026-11-29T19:21:19.540Z",
   "totalFetched": 13,
   "items": [
     {
@@ -25,10 +25,10 @@
         "windows"
       ],
       "license": "GPL-3.0",
-      "stars": 1812,
-      "forks": 278,
+      "stars": 1833,
+      "forks": 282,
       "createdAt": "2026-09-01T18:58:43Z",
-      "pushedAt": "2026-11-29T03:43:45Z",
+      "pushedAt": "2026-11-29T07:21:18Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,
@@ -54,7 +54,7 @@
         "workbuddy"
       ],
       "license": "MIT",
-      "stars": 1502,
+      "stars": 1509,
       "forks": 146,
       "createdAt": "2026-09-08T07:48:21Z",
       "pushedAt": "2026-10-19T16:34:57Z",
@@ -78,7 +78,7 @@
       "stars": 430,
       "forks": 24,
       "createdAt": "2026-11-08T09:56:44Z",
-      "pushedAt": "2026-11-28T11:43:30Z",
+      "pushedAt": "2026-11-29T11:55:16Z",
       "archived": false,
       "rank": 3,
       "rankDelta": null,
@@ -106,8 +106,8 @@
         "vibe-coding"
       ],
       "license": null,
-      "stars": 320,
-      "forks": 52,
+      "stars": 318,
+      "forks": 53,
       "createdAt": "2026-09-13T04:01:06Z",
       "pushedAt": "2026-09-15T06:52:48Z",
       "archived": false,
@@ -171,10 +171,10 @@
         "rapidocr"
       ],
       "license": "MIT",
-      "stars": 137,
-      "forks": 30,
+      "stars": 144,
+      "forks": 31,
       "createdAt": "2026-11-20T15:26:07Z",
-      "pushedAt": "2026-11-27T12:13:42Z",
+      "pushedAt": "2026-11-29T08:11:26Z",
       "archived": false,
       "rank": 6,
       "rankDelta": null,
@@ -295,10 +295,10 @@
         "latex"
       ],
       "license": null,
-      "stars": 80,
-      "forks": 7,
+      "stars": 81,
+      "forks": 8,
       "createdAt": "2026-11-27T02:01:45Z",
-      "pushedAt": "2026-11-28T16:47:29Z",
+      "pushedAt": "2026-11-29T16:26:02Z",
       "archived": false,
       "rank": 10,
       "rankDelta": null,
@@ -321,7 +321,7 @@
         "unity6"
       ],
       "license": null,
-      "stars": 58,
+      "stars": 59,
       "forks": 2,
       "createdAt": "2026-11-04T04:47:27Z",
       "pushedAt": "2026-11-25T04:45:27Z",

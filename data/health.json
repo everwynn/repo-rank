@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:46:50.146Z",
+  "updatedAt": "2026-11-29T19:21:19.540Z",
   "queries": [
     {
       "categoryId": "go",
@@ -326,8 +326,8 @@
       "window": "new",
       "query": "language:Dart created:>2026-08-31 stars:>=50",
       "status": "ok",
-      "fetched": 81,
-      "kept": 81
+      "fetched": 83,
+      "kept": 83
     },
     {
       "categoryId": "dart",
@@ -382,8 +382,8 @@
       "window": "active",
       "query": "language:Zig pushed:>2026-11-22 stars:>=500",
       "status": "ok",
-      "fetched": 38,
-      "kept": 38
+      "fetched": 39,
+      "kept": 39
     },
     {
       "categoryId": "react",
@@ -391,7 +391,7 @@
       "query": "topic:react",
       "status": "ok",
       "fetched": 100,
-      "kept": 80
+      "kept": 81
     },
     {
       "categoryId": "vue",
@@ -439,7 +439,7 @@
       "query": "topic:spring-boot",
       "status": "ok",
       "fetched": 100,
-      "kept": 86
+      "kept": 85
     },
     {
       "categoryId": "flutter",
@@ -542,16 +542,16 @@
       "window": "new",
       "query": "topic:epub created:>2026-08-31 stars:>=50",
       "status": "ok",
-      "fetched": 18,
-      "kept": 18
+      "fetched": 19,
+      "kept": 19
     },
     {
       "categoryId": "ebook-tools",
       "window": "new",
       "query": "topic:ebook-reader created:>2026-08-31 stars:>=50",
       "status": "ok",
-      "fetched": 9,
-      "kept": 9
+      "fetched": 10,
+      "kept": 10
     },
     {
       "categoryId": "ebook-tools",
@@ -638,16 +638,16 @@
       "window": "new",
       "query": "topic:audio-processing created:>2026-08-31 stars:>=50",
       "status": "ok",
-      "fetched": 7,
-      "kept": 7
+      "fetched": 14,
+      "kept": 14
     },
     {
       "categoryId": "audio-processing",
       "window": "new",
       "query": "topic:dsp created:>2026-08-31 stars:>=50",
       "status": "ok",
-      "fetched": 10,
-      "kept": 10
+      "fetched": 17,
+      "kept": 17
     },
     {
       "categoryId": "audio-processing",
@@ -846,8 +846,8 @@
       "window": "new",
       "query": "topic:llm-agent created:>2026-08-31 stars:>=50",
       "status": "ok",
-      "fetched": 27,
-      "kept": 27
+      "fetched": 26,
+      "kept": 26
     },
     {
       "categoryId": "agent-tools",
