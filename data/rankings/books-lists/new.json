@@ -1,7 +1,7 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-11-30T04:17:42.103Z",
+  "updatedAt": "2026-12-01T00:07:48.986Z",
   "totalFetched": 12,
   "items": [
     {
@@ -24,7 +24,7 @@
         "workbuddy"
       ],
       "license": "MIT",
-      "stars": 1511,
+      "stars": 1513,
       "forks": 146,
       "createdAt": "2026-09-08T07:48:21Z",
       "pushedAt": "2026-10-19T16:34:57Z",
@@ -45,10 +45,10 @@
         "ebook"
       ],
       "license": "GPL-3.0",
-      "stars": 432,
+      "stars": 433,
       "forks": 24,
       "createdAt": "2026-11-08T09:56:44Z",
-      "pushedAt": "2026-11-29T11:55:16Z",
+      "pushedAt": "2026-11-30T13:38:01Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
@@ -76,7 +76,7 @@
         "vibe-coding"
       ],
       "license": null,
-      "stars": 318,
+      "stars": 319,
       "forks": 53,
       "createdAt": "2026-09-13T04:01:06Z",
       "pushedAt": "2026-09-15T06:52:48Z",
@@ -141,12 +141,37 @@
         "rapidocr"
       ],
       "license": "MIT",
-      "stars": 154,
-      "forks": 31,
+      "stars": 213,
+      "forks": 32,
       "createdAt": "2026-11-20T15:26:07Z",
-      "pushedAt": "2026-11-29T08:11:26Z",
+      "pushedAt": "2026-11-30T20:31:37Z",
       "archived": false,
       "rank": 5,
+      "rankDelta": null,
+      "starsDelta": null
+    },
+    {
+      "id": 1473869694,
+      "fullName": "returnSGD/campus2offer",
+      "url": "https://github.com/returnSGD/campus2offer",
+      "description": "《把经历变成证据：计算机学生的四年规划与求职实战》——开源的计算机学生四年规划与求职手册，欢迎 PR 干货",
+      "homepage": null,
+      "language": "TeX",
+      "topics": [
+        "book",
+        "career",
+        "china",
+        "cs",
+        "job-hunting",
+        "latex"
+      ],
+      "license": null,
+      "stars": 92,
+      "forks": 8,
+      "createdAt": "2026-11-27T02:01:45Z",
+      "pushedAt": "2026-11-30T15:52:03Z",
+      "archived": false,
+      "rank": 6,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -178,12 +203,12 @@
         "study-guide"
       ],
       "license": null,
-      "stars": 87,
+      "stars": 89,
       "forks": 16,
       "createdAt": "2026-09-15T01:51:59Z",
       "pushedAt": "2026-11-02T23:42:10Z",
       "archived": false,
-      "rank": 6,
+      "rank": 7,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -220,7 +245,7 @@
       "createdAt": "2026-10-03T13:36:54Z",
       "pushedAt": "2026-10-06T04:32:33Z",
       "archived": false,
-      "rank": 7,
+      "rank": 8,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -244,31 +269,6 @@
       "forks": 15,
       "createdAt": "2026-10-22T14:00:11Z",
       "pushedAt": "2026-11-01T23:01:34Z",
-      "archived": false,
-      "rank": 8,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
-      "id": 1473869694,
-      "fullName": "returnSGD/campus2offer",
-      "url": "https://github.com/returnSGD/campus2offer",
-      "description": "《把经历变成证据：计算机学生的四年规划与求职实战》——开源的计算机学生四年规划与求职手册，欢迎 PR 干货",
-      "homepage": null,
-      "language": "TeX",
-      "topics": [
-        "book",
-        "career",
-        "china",
-        "cs",
-        "job-hunting",
-        "latex"
-      ],
-      "license": null,
-      "stars": 83,
-      "forks": 8,
-      "createdAt": "2026-11-27T02:01:45Z",
-      "pushedAt": "2026-11-29T16:26:02Z",
       "archived": false,
       "rank": 9,
       "rankDelta": null,
