@@ -1,7 +1,7 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-01T00:07:48.986Z",
+  "updatedAt": "2026-12-02T09:05:19.926Z",
   "totalFetched": 9,
   "items": [
     {
@@ -34,8 +34,8 @@
         "udemy-alternative"
       ],
       "license": "MIT",
-      "stars": 720,
-      "forks": 84,
+      "stars": 723,
+      "forks": 85,
       "createdAt": "2026-10-14T01:49:12Z",
       "pushedAt": "2026-10-29T04:35:59Z",
       "archived": false,
@@ -63,10 +63,10 @@
         "youtube"
       ],
       "license": "AGPL-3.0",
-      "stars": 373,
-      "forks": 59,
+      "stars": 395,
+      "forks": 63,
       "createdAt": "2026-11-16T11:22:42Z",
-      "pushedAt": "2026-11-30T17:45:27Z",
+      "pushedAt": "2026-12-02T05:57:05Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
@@ -128,7 +128,7 @@
         "whisper-cpp"
       ],
       "license": null,
-      "stars": 235,
+      "stars": 234,
       "forks": 1,
       "createdAt": "2026-09-24T17:31:47Z",
       "pushedAt": "2026-11-20T12:43:31Z",
@@ -157,7 +157,7 @@
         "voice-recorder"
       ],
       "license": "MIT",
-      "stars": 111,
+      "stars": 113,
       "forks": 31,
       "createdAt": "2026-11-16T08:56:19Z",
       "pushedAt": "2026-11-18T03:25:32Z",
@@ -182,8 +182,8 @@
         "transcripts"
       ],
       "license": null,
-      "stars": 78,
-      "forks": 30,
+      "stars": 80,
+      "forks": 31,
       "createdAt": "2026-11-16T20:17:27Z",
       "pushedAt": "2026-11-26T22:00:53Z",
       "archived": false,
@@ -220,7 +220,7 @@
       "stars": 72,
       "forks": 0,
       "createdAt": "2026-09-22T21:39:09Z",
-      "pushedAt": "2026-11-30T11:02:09Z",
+      "pushedAt": "2026-12-01T18:36:38Z",
       "archived": false,
       "rank": 7,
       "rankDelta": null,
