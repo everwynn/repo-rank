@@ -1,7 +1,7 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-02T09:05:19.926Z",
+  "updatedAt": "2026-12-03T13:32:54.025Z",
   "totalFetched": 12,
   "items": [
     {
@@ -24,8 +24,8 @@
         "workbuddy"
       ],
       "license": "MIT",
-      "stars": 1518,
-      "forks": 147,
+      "stars": 1525,
+      "forks": 148,
       "createdAt": "2026-09-08T07:48:21Z",
       "pushedAt": "2026-10-19T16:34:57Z",
       "archived": false,
@@ -45,10 +45,10 @@
         "ebook"
       ],
       "license": "GPL-3.0",
-      "stars": 434,
+      "stars": 435,
       "forks": 26,
       "createdAt": "2026-11-08T09:56:44Z",
-      "pushedAt": "2026-12-01T21:00:55Z",
+      "pushedAt": "2026-12-03T02:14:03Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
@@ -82,6 +82,32 @@
       "pushedAt": "2026-09-15T06:52:48Z",
       "archived": false,
       "rank": 3,
+      "rankDelta": null,
+      "starsDelta": null
+    },
+    {
+      "id": 1465589076,
+      "fullName": "wangyinbo-gif/zh-book-pipeline",
+      "url": "https://github.com/wangyinbo-gif/zh-book-pipeline",
+      "description": "中文扫描书→结构化可读书稿全流水线：OCR 双通道（横/竖排+页级去倾斜）· 块级结构与章节重建 · 三态质检 · 零依赖本地阅读器/离线包/题库 · 会话认证 · 公版原文抽样数据集(v1.0.9)。CPU-only，CI 端到端可复现。",
+      "homepage": null,
+      "language": "Python",
+      "topics": [
+        "book-pipeline",
+        "chinese",
+        "digitization",
+        "ebook",
+        "ocr",
+        "pdf",
+        "rapidocr"
+      ],
+      "license": "MIT",
+      "stars": 303,
+      "forks": 35,
+      "createdAt": "2026-11-20T15:26:07Z",
+      "pushedAt": "2026-12-02T13:56:56Z",
+      "archived": false,
+      "rank": 4,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -120,32 +146,6 @@
       "createdAt": "2026-09-27T12:06:01Z",
       "pushedAt": "2026-11-20T12:48:52Z",
       "archived": false,
-      "rank": 4,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
-      "id": 1465589076,
-      "fullName": "wangyinbo-gif/zh-book-pipeline",
-      "url": "https://github.com/wangyinbo-gif/zh-book-pipeline",
-      "description": "中文扫描书→结构化可读书稿全流水线：OCR 双通道（横/竖排+页级去倾斜）· 块级结构与章节重建 · 三态质检 · 零依赖本地阅读器/离线包/题库 · 会话认证 · 公版原文抽样数据集(v1.0.9)。CPU-only，CI 端到端可复现。",
-      "homepage": null,
-      "language": "Python",
-      "topics": [
-        "book-pipeline",
-        "chinese",
-        "digitization",
-        "ebook",
-        "ocr",
-        "pdf",
-        "rapidocr"
-      ],
-      "license": "MIT",
-      "stars": 247,
-      "forks": 33,
-      "createdAt": "2026-11-20T15:26:07Z",
-      "pushedAt": "2026-12-01T16:06:51Z",
-      "archived": false,
       "rank": 5,
       "rankDelta": null,
       "starsDelta": null
@@ -166,10 +166,10 @@
         "latex"
       ],
       "license": null,
-      "stars": 112,
+      "stars": 119,
       "forks": 9,
       "createdAt": "2026-11-27T02:01:45Z",
-      "pushedAt": "2026-12-01T16:01:43Z",
+      "pushedAt": "2026-12-02T16:08:06Z",
       "archived": false,
       "rank": 6,
       "rankDelta": null,
@@ -203,7 +203,7 @@
         "study-guide"
       ],
       "license": null,
-      "stars": 91,
+      "stars": 92,
       "forks": 16,
       "createdAt": "2026-09-15T01:51:59Z",
       "pushedAt": "2026-12-01T01:31:47Z",
@@ -240,7 +240,7 @@
         "learning-by-doing"
       ],
       "license": "MIT",
-      "stars": 85,
+      "stars": 86,
       "forks": 16,
       "createdAt": "2026-10-03T13:36:54Z",
       "pushedAt": "2026-10-06T04:32:33Z",
@@ -291,7 +291,7 @@
         "unity6"
       ],
       "license": null,
-      "stars": 61,
+      "stars": 64,
       "forks": 2,
       "createdAt": "2026-11-04T04:47:27Z",
       "pushedAt": "2026-11-25T04:45:27Z",
