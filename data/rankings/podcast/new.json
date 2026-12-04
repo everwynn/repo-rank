@@ -1,7 +1,7 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-03T13:32:54.025Z",
+  "updatedAt": "2026-12-04T11:34:03.267Z",
   "totalFetched": 9,
   "items": [
     {
@@ -63,10 +63,10 @@
         "youtube"
       ],
       "license": "AGPL-3.0",
-      "stars": 399,
-      "forks": 65,
+      "stars": 401,
+      "forks": 66,
       "createdAt": "2026-11-16T11:22:42Z",
-      "pushedAt": "2026-12-03T07:55:46Z",
+      "pushedAt": "2026-12-03T18:15:49Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
@@ -182,10 +182,10 @@
         "transcripts"
       ],
       "license": null,
-      "stars": 82,
-      "forks": 32,
+      "stars": 85,
+      "forks": 36,
       "createdAt": "2026-11-16T20:17:27Z",
-      "pushedAt": "2026-12-02T23:07:00Z",
+      "pushedAt": "2026-12-03T20:34:22Z",
       "archived": false,
       "rank": 6,
       "rankDelta": null,
@@ -220,7 +220,7 @@
       "stars": 72,
       "forks": 0,
       "createdAt": "2026-09-22T21:39:09Z",
-      "pushedAt": "2026-12-02T15:26:02Z",
+      "pushedAt": "2026-12-04T09:28:39Z",
       "archived": false,
       "rank": 7,
       "rankDelta": null,
