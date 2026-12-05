@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:26:08.718Z",
+  "updatedAt": "2026-12-05T19:20:45.114Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -69,7 +69,7 @@
     },
     "dart": {
       "total": 100,
-      "new": 80,
+      "new": 82,
       "active": 100
     },
     "scala": {
@@ -112,7 +112,7 @@
     },
     "ebook-tools": {
       "total": 100,
-      "new": 23
+      "new": 24
     },
     "tts": {
       "total": 100,
@@ -128,7 +128,7 @@
     },
     "music": {
       "total": 100,
-      "new": 99
+      "new": 100
     },
     "mcp": {
       "total": 100,

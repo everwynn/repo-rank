@@ -1,7 +1,7 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-05T04:26:08.718Z",
+  "updatedAt": "2026-12-05T19:20:45.114Z",
   "totalFetched": 9,
   "items": [
     {
@@ -34,8 +34,8 @@
         "udemy-alternative"
       ],
       "license": "MIT",
-      "stars": 724,
-      "forks": 87,
+      "stars": 726,
+      "forks": 88,
       "createdAt": "2026-10-14T01:49:12Z",
       "pushedAt": "2026-10-29T04:35:59Z",
       "archived": false,
@@ -66,7 +66,7 @@
       "stars": 406,
       "forks": 66,
       "createdAt": "2026-11-16T11:22:42Z",
-      "pushedAt": "2026-12-04T23:16:59Z",
+      "pushedAt": "2026-12-05T09:01:46Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
@@ -182,7 +182,7 @@
         "transcripts"
       ],
       "license": null,
-      "stars": 86,
+      "stars": 87,
       "forks": 37,
       "createdAt": "2026-11-16T20:17:27Z",
       "pushedAt": "2026-12-03T20:34:22Z",
@@ -220,7 +220,7 @@
       "stars": 72,
       "forks": 0,
       "createdAt": "2026-09-22T21:39:09Z",
-      "pushedAt": "2026-12-05T01:31:58Z",
+      "pushedAt": "2026-12-05T19:04:22Z",
       "archived": false,
       "rank": 7,
       "rankDelta": null,

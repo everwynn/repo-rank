@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:26:08.718Z",
+  "updatedAt": "2026-12-05T19:20:45.114Z",
   "queries": [
     {
       "categoryId": "go",
@@ -326,8 +326,8 @@
       "window": "new",
       "query": "language:Dart created:>2026-09-06 stars:>=50",
       "status": "ok",
-      "fetched": 80,
-      "kept": 80
+      "fetched": 82,
+      "kept": 82
     },
     {
       "categoryId": "dart",
@@ -542,16 +542,16 @@
       "window": "new",
       "query": "topic:epub created:>2026-09-06 stars:>=50",
       "status": "ok",
-      "fetched": 20,
-      "kept": 20
+      "fetched": 21,
+      "kept": 21
     },
     {
       "categoryId": "ebook-tools",
       "window": "new",
       "query": "topic:ebook-reader created:>2026-09-06 stars:>=50",
       "status": "ok",
-      "fetched": 8,
-      "kept": 8
+      "fetched": 9,
+      "kept": 9
     },
     {
       "categoryId": "ebook-tools",
@@ -590,16 +590,16 @@
       "window": "new",
       "query": "topic:text-to-speech created:>2026-09-06 stars:>=50",
       "status": "ok",
-      "fetched": 73,
-      "kept": 73
+      "fetched": 75,
+      "kept": 75
     },
     {
       "categoryId": "tts",
       "window": "new",
       "query": "topic:tts created:>2026-09-06 stars:>=50",
       "status": "ok",
-      "fetched": 53,
-      "kept": 53
+      "fetched": 54,
+      "kept": 54
     },
     {
       "categoryId": "tts",
@@ -726,8 +726,8 @@
       "window": "new",
       "query": "topic:music-player created:>2026-09-06 stars:>=50",
       "status": "ok",
-      "fetched": 67,
-      "kept": 67
+      "fetched": 68,
+      "kept": 68
     },
     {
       "categoryId": "music",
@@ -862,8 +862,8 @@
       "window": "new",
       "query": "topic:agentic-ai created:>2026-09-06 stars:>=50",
       "status": "ok",
-      "fetched": 97,
-      "kept": 97
+      "fetched": 99,
+      "kept": 99
     }
   ]
 }
