@@ -1,7 +1,7 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-04T11:34:03.267Z",
+  "updatedAt": "2026-12-05T04:26:08.718Z",
   "totalFetched": 12,
   "items": [
     {
@@ -24,7 +24,7 @@
         "workbuddy"
       ],
       "license": "MIT",
-      "stars": 1538,
+      "stars": 1544,
       "forks": 148,
       "createdAt": "2026-09-08T07:48:21Z",
       "pushedAt": "2026-10-19T16:34:57Z",
@@ -45,7 +45,7 @@
         "ebook"
       ],
       "license": "GPL-3.0",
-      "stars": 438,
+      "stars": 439,
       "forks": 26,
       "createdAt": "2026-11-08T09:56:44Z",
       "pushedAt": "2026-12-04T04:15:45Z",
@@ -71,7 +71,7 @@
         "rapidocr"
       ],
       "license": "MIT",
-      "stars": 321,
+      "stars": 326,
       "forks": 35,
       "createdAt": "2026-11-20T15:26:07Z",
       "pushedAt": "2026-12-02T13:56:56Z",
@@ -141,7 +141,7 @@
         "wechat-pay"
       ],
       "license": null,
-      "stars": 275,
+      "stars": 276,
       "forks": 2,
       "createdAt": "2026-09-27T12:06:01Z",
       "pushedAt": "2026-11-20T12:48:52Z",
@@ -203,7 +203,7 @@
         "study-guide"
       ],
       "license": null,
-      "stars": 94,
+      "stars": 95,
       "forks": 16,
       "createdAt": "2026-09-15T01:51:59Z",
       "pushedAt": "2026-12-01T01:31:47Z",
@@ -291,7 +291,7 @@
         "unity6"
       ],
       "license": null,
-      "stars": 69,
+      "stars": 70,
       "forks": 2,
       "createdAt": "2026-11-04T04:47:27Z",
       "pushedAt": "2026-12-04T08:18:54Z",
