@@ -1,7 +1,7 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-05T19:20:45.114Z",
+  "updatedAt": "2026-12-06T03:59:34.541Z",
   "totalFetched": 9,
   "items": [
     {
@@ -220,7 +220,7 @@
       "stars": 72,
       "forks": 0,
       "createdAt": "2026-09-22T21:39:09Z",
-      "pushedAt": "2026-12-05T19:04:22Z",
+      "pushedAt": "2026-12-06T01:28:25Z",
       "archived": false,
       "rank": 7,
       "rankDelta": null,

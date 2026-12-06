@@ -1,7 +1,7 @@
 {
   "categoryId": "books-lists",
   "window": "total",
-  "updatedAt": "2026-12-05T19:20:45.114Z",
+  "updatedAt": "2026-12-06T03:59:34.541Z",
   "totalFetched": 309,
   "items": [
     {
@@ -19,8 +19,8 @@
         "resource"
       ],
       "license": "CC-BY-4.0",
-      "stars": 403259,
-      "forks": 67409,
+      "stars": 403281,
+      "forks": 67428,
       "createdAt": "2013-10-11T06:50:37Z",
       "pushedAt": "2026-12-03T17:15:48Z",
       "archived": false,
@@ -51,7 +51,7 @@
         "training-providers"
       ],
       "license": null,
-      "stars": 184840,
+      "stars": 184842,
       "forks": 33282,
       "createdAt": "2013-11-16T02:37:24Z",
       "pushedAt": "2026-10-31T16:14:40Z",
@@ -81,8 +81,8 @@
         "programming"
       ],
       "license": null,
-      "stars": 133086,
-      "forks": 15643,
+      "stars": 133093,
+      "forks": 15645,
       "createdAt": "2022-11-04T11:08:34Z",
       "pushedAt": "2026-12-01T20:38:13Z",
       "archived": false,
@@ -114,7 +114,7 @@
         "vue"
       ],
       "license": "GPL-3.0",
-      "stars": 119760,
+      "stars": 119763,
       "forks": 28225,
       "createdAt": "2013-11-04T01:59:19Z",
       "pushedAt": "2026-07-29T00:39:06Z",
@@ -141,7 +141,7 @@
         "python"
       ],
       "license": "Apache-2.0",
-      "stars": 82917,
+      "stars": 82916,
       "forks": 12489,
       "createdAt": "2017-08-23T04:40:24Z",
       "pushedAt": "2024-07-30T09:32:19Z",
@@ -198,8 +198,8 @@
         "reinforcement-learning"
       ],
       "license": "Apache-2.0",
-      "stars": 60854,
-      "forks": 7172,
+      "stars": 60869,
+      "forks": 7174,
       "createdAt": "2025-09-09T02:41:44Z",
       "pushedAt": "2026-12-04T23:52:04Z",
       "archived": false,
@@ -229,7 +229,7 @@
         "shell-scripts"
       ],
       "license": "MIT",
-      "stars": 41707,
+      "stars": 41706,
       "forks": 3652,
       "createdAt": "2018-06-13T01:39:33Z",
       "pushedAt": "2023-11-28T03:26:23Z",
@@ -355,8 +355,8 @@
         "ubuntu-touch"
       ],
       "license": "AGPL-3.0",
-      "stars": 31593,
-      "forks": 2086,
+      "stars": 31604,
+      "forks": 2087,
       "createdAt": "2013-03-24T13:09:42Z",
       "pushedAt": "2026-12-05T18:03:26Z",
       "archived": false,
@@ -391,7 +391,7 @@
         "wasm"
       ],
       "license": null,
-      "stars": 31185,
+      "stars": 31188,
       "forks": 2601,
       "createdAt": "2018-08-07T05:01:21Z",
       "pushedAt": "2026-11-23T11:35:38Z",
@@ -417,8 +417,8 @@
         "oreilly-books"
       ],
       "license": "Apache-2.0",
-      "stars": 30584,
-      "forks": 6922,
+      "stars": 30586,
+      "forks": 6923,
       "createdAt": "2024-06-28T11:49:46Z",
       "pushedAt": "2026-04-24T10:20:08Z",
       "archived": false,
@@ -513,10 +513,10 @@
         "xml"
       ],
       "license": "AGPL-3.0",
-      "stars": 29078,
+      "stars": 29083,
       "forks": 2181,
       "createdAt": "2020-03-05T02:18:30Z",
-      "pushedAt": "2026-12-05T09:53:08Z",
+      "pushedAt": "2026-12-06T01:36:28Z",
       "archived": false,
       "rank": 17,
       "rankDelta": null,
@@ -552,10 +552,10 @@
         "webdav"
       ],
       "license": "AGPL-3.0",
-      "stars": 27021,
-      "forks": 1993,
+      "stars": 27031,
+      "forks": 1992,
       "createdAt": "2024-10-12T23:16:55Z",
-      "pushedAt": "2026-12-05T18:56:12Z",
+      "pushedAt": "2026-12-06T00:02:42Z",
       "archived": false,
       "rank": 18,
       "rankDelta": null,
@@ -584,7 +584,7 @@
       "stars": 26624,
       "forks": 2788,
       "createdAt": "2013-05-28T10:03:23Z",
-      "pushedAt": "2026-12-05T11:40:33Z",
+      "pushedAt": "2026-12-06T03:41:03Z",
       "archived": false,
       "rank": 19,
       "rankDelta": null,
@@ -611,7 +611,7 @@
         "virtualization"
       ],
       "license": null,
-      "stars": 26410,
+      "stars": 26411,
       "forks": 5766,
       "createdAt": "2014-09-05T04:06:39Z",
       "pushedAt": "2026-11-30T21:01:13Z",
@@ -694,7 +694,7 @@
         "rag"
       ],
       "license": null,
-      "stars": 24402,
+      "stars": 24403,
       "forks": 2675,
       "createdAt": "2022-03-31T13:19:32Z",
       "pushedAt": "2026-09-20T00:41:31Z",
@@ -720,7 +720,7 @@
       "stars": 24022,
       "forks": 4570,
       "createdAt": "2018-02-08T04:26:52Z",
-      "pushedAt": "2026-12-05T13:54:58Z",
+      "pushedAt": "2026-12-06T00:29:10Z",
       "archived": false,
       "rank": 24,
       "rankDelta": null,
@@ -836,7 +836,7 @@
         "roadmap"
       ],
       "license": null,
-      "stars": 19820,
+      "stars": 19821,
       "forks": 2246,
       "createdAt": "2015-05-05T10:45:36Z",
       "pushedAt": "2026-10-14T08:04:43Z",
@@ -859,8 +859,8 @@
         "rust-programming-language"
       ],
       "license": null,
-      "stars": 18688,
-      "forks": 4208,
+      "stars": 18691,
+      "forks": 4209,
       "createdAt": "2015-12-11T22:49:49Z",
       "pushedAt": "2026-11-25T19:57:24Z",
       "archived": false,
@@ -907,7 +907,7 @@
         "tutorials"
       ],
       "license": null,
-      "stars": 18648,
+      "stars": 18649,
       "forks": 1748,
       "createdAt": "2022-08-07T06:22:20Z",
       "pushedAt": "2026-12-01T06:52:43Z",
@@ -932,7 +932,7 @@
         "training-providers"
       ],
       "license": null,
-      "stars": 16716,
+      "stars": 16717,
       "forks": 1905,
       "createdAt": "2016-08-17T01:40:50Z",
       "pushedAt": "2023-12-26T15:46:02Z",
@@ -970,8 +970,8 @@
         "trading-strategies"
       ],
       "license": null,
-      "stars": 16157,
-      "forks": 1965,
+      "stars": 16162,
+      "forks": 1966,
       "createdAt": "2022-02-05T20:48:52Z",
       "pushedAt": "2026-11-21T10:24:06Z",
       "archived": false,
@@ -1067,7 +1067,7 @@
         "study-guide"
       ],
       "license": "Apache-2.0",
-      "stars": 14899,
+      "stars": 14900,
       "forks": 1155,
       "createdAt": "2018-04-28T04:11:24Z",
       "pushedAt": "2025-06-15T21:47:39Z",
@@ -1103,7 +1103,7 @@
         "theater"
       ],
       "license": null,
-      "stars": 14644,
+      "stars": 14645,
       "forks": 1183,
       "createdAt": "2015-05-30T10:48:21Z",
       "pushedAt": "2024-11-09T17:06:27Z",
@@ -1142,7 +1142,7 @@
       ],
       "license": null,
       "stars": 14319,
-      "forks": 2908,
+      "forks": 2907,
       "createdAt": "2017-04-07T10:46:50Z",
       "pushedAt": "2026-02-03T19:27:04Z",
       "archived": false,
@@ -1214,7 +1214,7 @@
         "software-design"
       ],
       "license": null,
-      "stars": 12971,
+      "stars": 12973,
       "forks": 3665,
       "createdAt": "2019-08-16T07:52:45Z",
       "pushedAt": "2025-06-20T06:12:25Z",
@@ -1241,7 +1241,7 @@
         "video"
       ],
       "license": null,
-      "stars": 12295,
+      "stars": 12296,
       "forks": 820,
       "createdAt": "2015-05-07T09:10:36Z",
       "pushedAt": "2026-10-15T07:51:27Z",
@@ -1296,7 +1296,7 @@
         "python"
       ],
       "license": null,
-      "stars": 11634,
+      "stars": 11635,
       "forks": 2626,
       "createdAt": "2019-12-22T03:05:17Z",
       "pushedAt": "2023-07-28T10:46:41Z",
@@ -1323,7 +1323,7 @@
         "software-engineering"
       ],
       "license": null,
-      "stars": 11458,
+      "stars": 11457,
       "forks": 892,
       "createdAt": "2021-06-25T17:47:04Z",
       "pushedAt": "2023-03-15T13:16:48Z",
@@ -1374,7 +1374,7 @@
         "papers"
       ],
       "license": null,
-      "stars": 11277,
+      "stars": 11276,
       "forks": 1210,
       "createdAt": "2020-02-06T13:34:23Z",
       "pushedAt": "2024-08-29T02:14:04Z",
@@ -1404,7 +1404,7 @@
         "scripting-language"
       ],
       "license": null,
-      "stars": 11207,
+      "stars": 11206,
       "forks": 1319,
       "createdAt": "2017-01-15T19:46:57Z",
       "pushedAt": "2024-08-07T12:07:07Z",
@@ -1428,7 +1428,7 @@
         "raytracing"
       ],
       "license": "CC0-1.0",
-      "stars": 10779,
+      "stars": 10781,
       "forks": 1015,
       "createdAt": "2019-07-18T22:17:09Z",
       "pushedAt": "2026-08-10T22:10:55Z",
@@ -1524,7 +1524,7 @@
         "text-processing"
       ],
       "license": null,
-      "stars": 10177,
+      "stars": 10178,
       "forks": 693,
       "createdAt": "2017-03-25T04:38:11Z",
       "pushedAt": "2024-06-05T08:57:02Z",
@@ -1614,7 +1614,7 @@
         "virtual-machine"
       ],
       "license": null,
-      "stars": 9977,
+      "stars": 9976,
       "forks": 719,
       "createdAt": "2016-07-13T20:54:48Z",
       "pushedAt": "2024-05-26T14:07:19Z",
@@ -1725,7 +1725,7 @@
         "translation"
       ],
       "license": null,
-      "stars": 8778,
+      "stars": 8777,
       "forks": 2664,
       "createdAt": "2016-04-30T22:11:50Z",
       "pushedAt": "2026-06-06T10:04:17Z",
@@ -1755,7 +1755,7 @@
         "lkmpg"
       ],
       "license": "OSL-3.0",
-      "stars": 8670,
+      "stars": 8669,
       "forks": 629,
       "createdAt": "2021-07-21T22:24:43Z",
       "pushedAt": "2026-09-07T18:07:29Z",
@@ -1789,8 +1789,8 @@
         "performance-engineering"
       ],
       "license": "Apache-2.0",
-      "stars": 8596,
-      "forks": 721,
+      "stars": 8598,
+      "forks": 722,
       "createdAt": "2026-08-22T15:30:41Z",
       "pushedAt": "2026-12-04T13:31:23Z",
       "archived": false,
@@ -1813,7 +1813,7 @@
         "tensorflow"
       ],
       "license": null,
-      "stars": 8566,
+      "stars": 8567,
       "forks": 874,
       "createdAt": "2017-08-01T06:00:56Z",
       "pushedAt": "2020-10-22T05:26:17Z",
@@ -1839,7 +1839,7 @@
         "japanese"
       ],
       "license": null,
-      "stars": 8005,
+      "stars": 8006,
       "forks": 521,
       "createdAt": "2020-12-12T11:52:59Z",
       "pushedAt": "2026-04-21T22:42:36Z",
@@ -1971,7 +1971,7 @@
         "resources"
       ],
       "license": null,
-      "stars": 7816,
+      "stars": 7815,
       "forks": 830,
       "createdAt": "2017-06-05T19:58:10Z",
       "pushedAt": "2026-03-04T15:38:20Z",
@@ -2162,10 +2162,10 @@
         "open-source"
       ],
       "license": "AGPL-3.0",
-      "stars": 6997,
+      "stars": 6999,
       "forks": 2145,
       "createdAt": "2008-10-30T05:20:14Z",
-      "pushedAt": "2026-12-05T16:06:45Z",
+      "pushedAt": "2026-12-06T01:32:34Z",
       "archived": false,
       "rank": 75,
       "rankDelta": null,
@@ -2234,7 +2234,7 @@
         "translation"
       ],
       "license": "MIT",
-      "stars": 6858,
+      "stars": 6861,
       "forks": 510,
       "createdAt": "2025-02-12T06:10:59Z",
       "pushedAt": "2026-12-01T07:19:33Z",
@@ -2292,7 +2292,7 @@
         "self-hosted"
       ],
       "license": "GPL-3.0",
-      "stars": 6719,
+      "stars": 6720,
       "forks": 591,
       "createdAt": "2024-06-23T12:46:02Z",
       "pushedAt": "2026-10-09T13:44:43Z",
@@ -2409,7 +2409,7 @@
         "security"
       ],
       "license": null,
-      "stars": 6554,
+      "stars": 6555,
       "forks": 1209,
       "createdAt": "2018-11-25T12:48:33Z",
       "pushedAt": "2024-07-26T09:05:17Z",
@@ -2483,7 +2483,7 @@
       ],
       "license": "MIT",
       "stars": 6405,
-      "forks": 676,
+      "forks": 675,
       "createdAt": "2020-11-18T19:25:20Z",
       "pushedAt": "2026-09-28T11:37:40Z",
       "archived": false,
@@ -2545,7 +2545,7 @@
         "voice-synthesis"
       ],
       "license": "MIT",
-      "stars": 6309,
+      "stars": 6311,
       "forks": 514,
       "createdAt": "2025-04-24T01:06:05Z",
       "pushedAt": "2026-12-05T17:52:50Z",
@@ -2595,7 +2595,7 @@
         "notes"
       ],
       "license": null,
-      "stars": 6133,
+      "stars": 6132,
       "forks": 833,
       "createdAt": "2016-11-17T04:05:58Z",
       "pushedAt": "2023-11-26T13:16:01Z",
@@ -2650,7 +2650,7 @@
         "tips"
       ],
       "license": null,
-      "stars": 6057,
+      "stars": 6058,
       "forks": 445,
       "createdAt": "2017-04-04T09:09:48Z",
       "pushedAt": "2026-10-16T14:38:34Z",
@@ -2727,7 +2727,7 @@
         "ydkjs"
       ],
       "license": null,
-      "stars": 5857,
+      "stars": 5856,
       "forks": 847,
       "createdAt": "2015-12-16T18:36:24Z",
       "pushedAt": "2026-06-15T16:19:17Z",
@@ -2850,8 +2850,8 @@
         "zlibrary"
       ],
       "license": "MIT",
-      "stars": 5237,
-      "forks": 443,
+      "stars": 5257,
+      "forks": 445,
       "createdAt": "2026-04-10T02:20:43Z",
       "pushedAt": "2026-12-04T08:32:09Z",
       "archived": false,
