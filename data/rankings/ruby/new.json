@@ -1,8 +1,8 @@
 {
   "categoryId": "ruby",
   "window": "new",
-  "updatedAt": "2026-12-06T03:59:34.541Z",
-  "totalFetched": 16,
+  "updatedAt": "2026-12-06T19:21:08.931Z",
+  "totalFetched": 17,
   "items": [
     {
       "id": 1417926206,
@@ -13,7 +13,7 @@
       "language": "Ruby",
       "topics": [],
       "license": null,
-      "stars": 409,
+      "stars": 411,
       "forks": 50,
       "createdAt": "2026-10-13T20:23:40Z",
       "pushedAt": "2026-11-18T17:53:38Z",
@@ -31,7 +31,7 @@
       "language": "Ruby",
       "topics": [],
       "license": "MIT",
-      "stars": 322,
+      "stars": 327,
       "forks": 69,
       "createdAt": "2026-11-04T02:25:54Z",
       "pushedAt": "2026-11-08T15:21:34Z",
@@ -49,7 +49,7 @@
       "language": "Ruby",
       "topics": [],
       "license": "MIT",
-      "stars": 241,
+      "stars": 242,
       "forks": 32,
       "createdAt": "2026-09-26T15:33:53Z",
       "pushedAt": "2026-11-11T03:38:44Z",
@@ -87,10 +87,10 @@
         "time-tracking"
       ],
       "license": "AGPL-3.0",
-      "stars": 171,
+      "stars": 172,
       "forks": 13,
       "createdAt": "2026-10-11T22:40:20Z",
-      "pushedAt": "2026-12-06T03:26:40Z",
+      "pushedAt": "2026-12-06T19:08:48Z",
       "archived": false,
       "rank": 4,
       "rankDelta": null,
@@ -134,9 +134,31 @@
       "stars": 103,
       "forks": 44,
       "createdAt": "2026-09-16T13:59:49Z",
-      "pushedAt": "2026-12-06T00:29:41Z",
+      "pushedAt": "2026-12-06T18:12:47Z",
       "archived": false,
       "rank": 6,
+      "rankDelta": null,
+      "starsDelta": null
+    },
+    {
+      "id": 1485159499,
+      "fullName": "siderhythmregister/DLSS5LABR",
+      "url": "https://github.com/siderhythmregister/DLSS5LABR",
+      "description": "Windows utility designed to help users manage supported DLSS 5-related graphics components and configurations in compatible PC games.",
+      "homepage": null,
+      "language": "Ruby",
+      "topics": [
+        "dlss5-tool",
+        "nextjs",
+        "windows"
+      ],
+      "license": "Unlicense",
+      "stars": 102,
+      "forks": 0,
+      "createdAt": "2026-12-05T22:08:37Z",
+      "pushedAt": "2026-12-06T08:08:07Z",
+      "archived": false,
+      "rank": 7,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -160,12 +182,12 @@
         "ticketing-system"
       ],
       "license": "MIT",
-      "stars": 92,
+      "stars": 94,
       "forks": 0,
       "createdAt": "2026-11-18T05:17:49Z",
       "pushedAt": "2026-12-03T02:32:11Z",
       "archived": false,
-      "rank": 7,
+      "rank": 8,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -183,7 +205,7 @@
       "createdAt": "2026-09-15T22:11:56Z",
       "pushedAt": "2026-11-06T20:17:28Z",
       "archived": false,
-      "rank": 8,
+      "rank": 9,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -214,7 +236,7 @@
       "createdAt": "2026-11-08T13:47:35Z",
       "pushedAt": "2026-12-05T10:00:45Z",
       "archived": false,
-      "rank": 9,
+      "rank": 10,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -227,12 +249,12 @@
       "language": "Ruby",
       "topics": [],
       "license": "MIT",
-      "stars": 70,
+      "stars": 69,
       "forks": 0,
       "createdAt": "2026-11-09T08:18:44Z",
       "pushedAt": "2026-12-01T09:00:04Z",
       "archived": false,
-      "rank": 10,
+      "rank": 11,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -258,7 +280,7 @@
       "createdAt": "2026-11-20T23:24:07Z",
       "pushedAt": "2026-12-04T09:34:37Z",
       "archived": false,
-      "rank": 11,
+      "rank": 12,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -276,7 +298,7 @@
       "createdAt": "2026-09-18T17:46:05Z",
       "pushedAt": "2026-10-09T16:41:17Z",
       "archived": false,
-      "rank": 12,
+      "rank": 13,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -294,7 +316,7 @@
       "createdAt": "2026-09-18T15:30:56Z",
       "pushedAt": "2026-10-12T16:55:06Z",
       "archived": false,
-      "rank": 13,
+      "rank": 14,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -312,7 +334,7 @@
       "createdAt": "2026-11-15T06:51:22Z",
       "pushedAt": "2026-11-15T07:16:01Z",
       "archived": false,
-      "rank": 14,
+      "rank": 15,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -330,7 +352,7 @@
       "createdAt": "2026-09-25T15:50:36Z",
       "pushedAt": "2026-10-02T04:33:33Z",
       "archived": false,
-      "rank": 15,
+      "rank": 16,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -348,7 +370,7 @@
       "createdAt": "2026-10-02T20:45:13Z",
       "pushedAt": "2026-10-07T15:20:23Z",
       "archived": false,
-      "rank": 16,
+      "rank": 17,
       "rankDelta": null,
       "starsDelta": null
     }

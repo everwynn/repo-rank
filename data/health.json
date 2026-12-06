@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:59:34.541Z",
+  "updatedAt": "2026-12-06T19:21:08.931Z",
   "queries": [
     {
       "categoryId": "go",
@@ -278,8 +278,8 @@
       "window": "new",
       "query": "language:PHP created:>2026-09-07 stars:>=50",
       "status": "ok",
-      "fetched": 43,
-      "kept": 43
+      "fetched": 42,
+      "kept": 42
     },
     {
       "categoryId": "php",
@@ -302,8 +302,8 @@
       "window": "new",
       "query": "language:Ruby created:>2026-09-07 stars:>=50",
       "status": "ok",
-      "fetched": 16,
-      "kept": 16
+      "fetched": 17,
+      "kept": 17
     },
     {
       "categoryId": "ruby",
@@ -382,8 +382,8 @@
       "window": "active",
       "query": "language:Zig pushed:>2026-11-29 stars:>=500",
       "status": "ok",
-      "fetched": 45,
-      "kept": 45
+      "fetched": 48,
+      "kept": 48
     },
     {
       "categoryId": "react",
@@ -510,8 +510,8 @@
       "window": "new",
       "query": "topic:ebook created:>2026-09-07 stars:>=50",
       "status": "ok",
-      "fetched": 6,
-      "kept": 6
+      "fetched": 7,
+      "kept": 7
     },
     {
       "categoryId": "ebook-tools",
@@ -542,8 +542,8 @@
       "window": "new",
       "query": "topic:epub created:>2026-09-07 stars:>=50",
       "status": "ok",
-      "fetched": 21,
-      "kept": 21
+      "fetched": 23,
+      "kept": 23
     },
     {
       "categoryId": "ebook-tools",
@@ -638,8 +638,8 @@
       "window": "new",
       "query": "topic:audio-processing created:>2026-09-07 stars:>=50",
       "status": "ok",
-      "fetched": 10,
-      "kept": 10
+      "fetched": 11,
+      "kept": 11
     },
     {
       "categoryId": "audio-processing",
@@ -726,8 +726,8 @@
       "window": "new",
       "query": "topic:music-player created:>2026-09-07 stars:>=50",
       "status": "ok",
-      "fetched": 65,
-      "kept": 65
+      "fetched": 67,
+      "kept": 67
     },
     {
       "categoryId": "music",
@@ -862,8 +862,8 @@
       "window": "new",
       "query": "topic:agentic-ai created:>2026-09-07 stars:>=50",
       "status": "ok",
-      "fetched": 98,
-      "kept": 98
+      "fetched": 100,
+      "kept": 100
     }
   ]
 }
