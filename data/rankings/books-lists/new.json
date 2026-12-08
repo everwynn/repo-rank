@@ -1,7 +1,7 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-07T04:19:16.548Z",
+  "updatedAt": "2026-12-08T00:33:57.234Z",
   "totalFetched": 12,
   "items": [
     {
@@ -19,7 +19,7 @@
       "stars": 444,
       "forks": 26,
       "createdAt": "2026-11-08T09:56:44Z",
-      "pushedAt": "2026-12-06T11:52:27Z",
+      "pushedAt": "2026-12-07T13:21:37Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,
@@ -42,7 +42,7 @@
         "rapidocr"
       ],
       "license": "MIT",
-      "stars": 356,
+      "stars": 385,
       "forks": 36,
       "createdAt": "2026-11-20T15:26:07Z",
       "pushedAt": "2026-12-02T13:56:56Z",
@@ -122,6 +122,33 @@
       "starsDelta": null
     },
     {
+      "id": 1419534861,
+      "fullName": "tajirhas9/pdf2epub-ai",
+      "url": "https://github.com/tajirhas9/pdf2epub-ai",
+      "description": "LLM-assisted PDF to reflowable EPUB3 converter",
+      "homepage": null,
+      "language": "Python",
+      "topics": [
+        "ebook",
+        "epub",
+        "epub3",
+        "llm",
+        "ocr",
+        "pdf",
+        "pdf-to-epub",
+        "vue"
+      ],
+      "license": null,
+      "stars": 163,
+      "forks": 10,
+      "createdAt": "2026-10-14T17:21:42Z",
+      "pushedAt": "2026-12-03T09:34:48Z",
+      "archived": false,
+      "rank": 5,
+      "rankDelta": null,
+      "starsDelta": null
+    },
+    {
       "id": 1473869694,
       "fullName": "returnSGD/campus2offer",
       "url": "https://github.com/returnSGD/campus2offer",
@@ -137,12 +164,12 @@
         "latex"
       ],
       "license": null,
-      "stars": 122,
-      "forks": 9,
+      "stars": 126,
+      "forks": 10,
       "createdAt": "2026-11-27T02:01:45Z",
       "pushedAt": "2026-12-02T16:08:06Z",
       "archived": false,
-      "rank": 5,
+      "rank": 6,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -178,33 +205,6 @@
       "forks": 17,
       "createdAt": "2026-09-15T01:51:59Z",
       "pushedAt": "2026-12-01T01:31:47Z",
-      "archived": false,
-      "rank": 6,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
-      "id": 1419534861,
-      "fullName": "tajirhas9/pdf2epub-ai",
-      "url": "https://github.com/tajirhas9/pdf2epub-ai",
-      "description": "LLM-assisted PDF to reflowable EPUB3 converter",
-      "homepage": null,
-      "language": "Python",
-      "topics": [
-        "ebook",
-        "epub",
-        "epub3",
-        "llm",
-        "ocr",
-        "pdf",
-        "pdf-to-epub",
-        "vue"
-      ],
-      "license": null,
-      "stars": 97,
-      "forks": 7,
-      "createdAt": "2026-10-14T17:21:42Z",
-      "pushedAt": "2026-12-03T09:34:48Z",
       "archived": false,
       "rank": 7,
       "rankDelta": null,
