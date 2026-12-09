@@ -1,7 +1,7 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-08T22:26:59.245Z",
+  "updatedAt": "2026-12-09T07:43:22.902Z",
   "totalFetched": 12,
   "items": [
     {
@@ -16,7 +16,7 @@
         "ebook"
       ],
       "license": "GPL-3.0",
-      "stars": 447,
+      "stars": 446,
       "forks": 26,
       "createdAt": "2026-11-08T09:56:44Z",
       "pushedAt": "2026-12-08T14:23:53Z",
@@ -42,10 +42,10 @@
         "rapidocr"
       ],
       "license": "MIT",
-      "stars": 397,
+      "stars": 399,
       "forks": 36,
       "createdAt": "2026-11-20T15:26:07Z",
-      "pushedAt": "2026-12-02T13:56:56Z",
+      "pushedAt": "2026-12-09T07:40:21Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
@@ -73,7 +73,7 @@
         "vibe-coding"
       ],
       "license": null,
-      "stars": 320,
+      "stars": 321,
       "forks": 54,
       "createdAt": "2026-09-13T04:01:06Z",
       "pushedAt": "2026-09-15T06:52:48Z",
@@ -139,7 +139,7 @@
         "vue"
       ],
       "license": null,
-      "stars": 202,
+      "stars": 221,
       "forks": 11,
       "createdAt": "2026-10-14T17:21:42Z",
       "pushedAt": "2026-12-03T09:34:48Z",
@@ -201,7 +201,7 @@
         "study-guide"
       ],
       "license": null,
-      "stars": 103,
+      "stars": 104,
       "forks": 18,
       "createdAt": "2026-09-15T01:51:59Z",
       "pushedAt": "2026-12-01T01:31:47Z",

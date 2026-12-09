@@ -1,8 +1,8 @@
 {
   "categoryId": "php",
   "window": "new",
-  "updatedAt": "2026-12-08T22:26:59.245Z",
-  "totalFetched": 41,
+  "updatedAt": "2026-12-09T07:43:22.902Z",
+  "totalFetched": 40,
   "items": [
     {
       "id": 1450792839,
@@ -23,10 +23,10 @@
         "vps"
       ],
       "license": "AGPL-3.0",
-      "stars": 1363,
+      "stars": 1365,
       "forks": 139,
       "createdAt": "2026-11-09T00:47:33Z",
-      "pushedAt": "2026-12-08T22:01:53Z",
+      "pushedAt": "2026-12-09T03:46:36Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,
@@ -47,8 +47,8 @@
         "freedomains"
       ],
       "license": "MIT",
-      "stars": 912,
-      "forks": 20,
+      "stars": 1023,
+      "forks": 22,
       "createdAt": "2026-11-24T16:21:23Z",
       "pushedAt": "2026-12-07T09:06:07Z",
       "archived": false,
@@ -83,7 +83,7 @@
       "language": "PHP",
       "topics": [],
       "license": null,
-      "stars": 455,
+      "stars": 456,
       "forks": 3,
       "createdAt": "2026-09-11T02:13:29Z",
       "pushedAt": "2026-12-08T15:39:48Z",
@@ -113,8 +113,8 @@
         "workflow"
       ],
       "license": "Apache-2.0",
-      "stars": 429,
-      "forks": 35,
+      "stars": 430,
+      "forks": 36,
       "createdAt": "2026-09-14T14:02:05Z",
       "pushedAt": "2026-12-07T01:43:07Z",
       "archived": false,
@@ -131,43 +131,12 @@
       "language": "PHP",
       "topics": [],
       "license": "MIT",
-      "stars": 272,
+      "stars": 276,
       "forks": 102,
       "createdAt": "2026-11-02T09:19:12Z",
       "pushedAt": "2026-12-03T13:40:45Z",
       "archived": false,
       "rank": 6,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
-      "id": 1363692978,
-      "fullName": "Heyosseus/sloppy",
-      "url": "https://github.com/Heyosseus/sloppy",
-      "description": "Static analysis for the debt AI agents leave in PHP: 34 rules, Claude Code hooks, git-diff review, a Rector and Pint fix pass, Pest expectations, CI annotations and an MCP server. Deterministic, local, no LLM.",
-      "homepage": null,
-      "language": "PHP",
-      "topics": [
-        "ai",
-        "code-quality",
-        "filament",
-        "laravel",
-        "linter",
-        "mcp",
-        "pest",
-        "php",
-        "pint",
-        "rectorphp",
-        "static-analysis",
-        "technical-debt"
-      ],
-      "license": "MIT",
-      "stars": 243,
-      "forks": 4,
-      "createdAt": "2026-09-10T07:41:59Z",
-      "pushedAt": "2026-12-03T12:46:11Z",
-      "archived": false,
-      "rank": 7,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -197,7 +166,7 @@
       "createdAt": "2026-11-06T05:53:39Z",
       "pushedAt": "2026-11-26T05:13:46Z",
       "archived": false,
-      "rank": 8,
+      "rank": 7,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -224,7 +193,7 @@
       "createdAt": "2026-11-16T21:34:48Z",
       "pushedAt": "2026-12-04T15:07:00Z",
       "archived": false,
-      "rank": 9,
+      "rank": 8,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -242,7 +211,7 @@
       "createdAt": "2026-09-24T09:06:10Z",
       "pushedAt": "2026-12-04T07:06:36Z",
       "archived": false,
-      "rank": 10,
+      "rank": 9,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -263,9 +232,9 @@
       "stars": 123,
       "forks": 4,
       "createdAt": "2026-09-24T16:08:57Z",
-      "pushedAt": "2026-12-08T21:07:26Z",
+      "pushedAt": "2026-12-09T00:31:08Z",
       "archived": false,
-      "rank": 11,
+      "rank": 10,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -293,7 +262,7 @@
       "createdAt": "2026-10-21T04:01:24Z",
       "pushedAt": "2026-10-24T23:12:59Z",
       "archived": false,
-      "rank": 12,
+      "rank": 11,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -311,7 +280,7 @@
       "createdAt": "2026-10-17T06:40:47Z",
       "pushedAt": "2026-10-17T06:41:47Z",
       "archived": false,
-      "rank": 13,
+      "rank": 12,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -348,7 +317,7 @@
       "createdAt": "2026-09-26T23:11:29Z",
       "pushedAt": "2026-11-23T09:58:58Z",
       "archived": false,
-      "rank": 14,
+      "rank": 13,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -366,7 +335,7 @@
       "createdAt": "2026-10-17T06:36:10Z",
       "pushedAt": "2026-10-17T06:37:02Z",
       "archived": false,
-      "rank": 15,
+      "rank": 14,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -384,7 +353,7 @@
       "createdAt": "2026-10-17T06:33:44Z",
       "pushedAt": "2026-10-17T06:34:38Z",
       "archived": false,
-      "rank": 16,
+      "rank": 15,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -402,7 +371,7 @@
       "createdAt": "2026-10-17T06:38:21Z",
       "pushedAt": "2026-10-17T06:39:21Z",
       "archived": false,
-      "rank": 17,
+      "rank": 16,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -420,7 +389,7 @@
       "createdAt": "2026-10-17T06:34:56Z",
       "pushedAt": "2026-10-17T06:35:48Z",
       "archived": false,
-      "rank": 18,
+      "rank": 17,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -438,7 +407,7 @@
       "createdAt": "2026-10-12T06:33:57Z",
       "pushedAt": "2026-10-15T08:45:09Z",
       "archived": false,
-      "rank": 19,
+      "rank": 18,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -470,7 +439,7 @@
       "createdAt": "2026-10-28T08:42:06Z",
       "pushedAt": "2026-12-07T20:37:43Z",
       "archived": false,
-      "rank": 20,
+      "rank": 19,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -504,7 +473,7 @@
       "createdAt": "2026-10-18T06:18:00Z",
       "pushedAt": "2026-11-16T08:21:50Z",
       "archived": false,
-      "rank": 21,
+      "rank": 20,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -533,7 +502,7 @@
       "createdAt": "2026-09-18T11:05:47Z",
       "pushedAt": "2026-12-01T13:11:22Z",
       "archived": false,
-      "rank": 22,
+      "rank": 21,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -551,7 +520,7 @@
       "createdAt": "2026-10-08T16:07:34Z",
       "pushedAt": "2026-10-20T15:32:20Z",
       "archived": false,
-      "rank": 23,
+      "rank": 22,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -577,7 +546,7 @@
       "createdAt": "2026-09-12T13:19:23Z",
       "pushedAt": "2026-11-22T18:36:58Z",
       "archived": false,
-      "rank": 24,
+      "rank": 23,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -595,7 +564,7 @@
       "createdAt": "2026-11-24T00:47:44Z",
       "pushedAt": "2026-11-25T09:44:07Z",
       "archived": false,
-      "rank": 25,
+      "rank": 24,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -618,7 +587,7 @@
       "createdAt": "2026-11-17T12:04:48Z",
       "pushedAt": "2026-11-23T10:36:25Z",
       "archived": false,
-      "rank": 26,
+      "rank": 25,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -636,7 +605,7 @@
       "createdAt": "2026-10-15T22:29:35Z",
       "pushedAt": "2026-11-28T11:49:47Z",
       "archived": false,
-      "rank": 27,
+      "rank": 26,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -654,7 +623,7 @@
       "createdAt": "2026-11-13T14:19:56Z",
       "pushedAt": "2026-11-30T17:51:09Z",
       "archived": false,
-      "rank": 28,
+      "rank": 27,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -672,7 +641,7 @@
       "createdAt": "2026-09-30T18:35:30Z",
       "pushedAt": "2026-12-07T16:19:31Z",
       "archived": false,
-      "rank": 29,
+      "rank": 28,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -690,7 +659,7 @@
       "createdAt": "2026-10-03T10:39:11Z",
       "pushedAt": "2026-10-10T15:17:00Z",
       "archived": false,
-      "rank": 30,
+      "rank": 29,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -713,7 +682,7 @@
       "createdAt": "2026-12-01T22:05:00Z",
       "pushedAt": "2026-12-01T23:00:13Z",
       "archived": false,
-      "rank": 31,
+      "rank": 30,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -752,7 +721,7 @@
       "createdAt": "2026-09-19T13:28:28Z",
       "pushedAt": "2026-10-13T19:07:42Z",
       "archived": false,
-      "rank": 32,
+      "rank": 31,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -770,7 +739,7 @@
       "createdAt": "2026-09-17T12:22:16Z",
       "pushedAt": "2026-09-25T11:49:53Z",
       "archived": false,
-      "rank": 33,
+      "rank": 32,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -784,11 +753,11 @@
       "topics": [],
       "license": null,
       "stars": 78,
-      "forks": 49,
+      "forks": 50,
       "createdAt": "2026-09-11T15:01:42Z",
       "pushedAt": "2026-12-04T10:39:44Z",
       "archived": true,
-      "rank": 34,
+      "rank": 33,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -801,12 +770,12 @@
       "language": "PHP",
       "topics": [],
       "license": "MIT",
-      "stars": 71,
+      "stars": 72,
       "forks": 1,
       "createdAt": "2026-09-13T09:44:11Z",
       "pushedAt": "2026-12-08T15:35:39Z",
       "archived": false,
-      "rank": 35,
+      "rank": 34,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -824,7 +793,7 @@
       "createdAt": "2026-10-20T15:30:34Z",
       "pushedAt": "2026-10-21T04:13:16Z",
       "archived": false,
-      "rank": 36,
+      "rank": 35,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -863,7 +832,7 @@
       "createdAt": "2026-10-15T12:11:31Z",
       "pushedAt": "2026-12-07T16:10:29Z",
       "archived": false,
-      "rank": 37,
+      "rank": 36,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -886,7 +855,7 @@
       "createdAt": "2026-10-29T07:42:45Z",
       "pushedAt": "2026-11-29T08:35:08Z",
       "archived": false,
-      "rank": 38,
+      "rank": 37,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -904,7 +873,7 @@
       "createdAt": "2026-09-15T17:28:20Z",
       "pushedAt": "2026-09-21T15:38:18Z",
       "archived": false,
-      "rank": 39,
+      "rank": 38,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -931,7 +900,7 @@
       "createdAt": "2026-11-06T10:44:21Z",
       "pushedAt": "2026-12-05T21:52:31Z",
       "archived": false,
-      "rank": 40,
+      "rank": 39,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -970,7 +939,7 @@
       "createdAt": "2026-10-15T13:49:17Z",
       "pushedAt": "2026-11-27T09:55:54Z",
       "archived": false,
-      "rank": 41,
+      "rank": 40,
       "rankDelta": null,
       "starsDelta": null
     }
