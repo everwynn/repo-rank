@@ -1,8 +1,8 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-09T07:43:22.902Z",
-  "totalFetched": 12,
+  "updatedAt": "2026-12-10T01:32:50.217Z",
+  "totalFetched": 13,
   "items": [
     {
       "id": 1450160937,
@@ -19,7 +19,7 @@
       "stars": 446,
       "forks": 26,
       "createdAt": "2026-11-08T09:56:44Z",
-      "pushedAt": "2026-12-08T14:23:53Z",
+      "pushedAt": "2026-12-09T16:41:14Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,
@@ -83,6 +83,33 @@
       "starsDelta": null
     },
     {
+      "id": 1419534861,
+      "fullName": "tajirhas9/pdf2epub-ai",
+      "url": "https://github.com/tajirhas9/pdf2epub-ai",
+      "description": "LLM-assisted PDF to reflowable EPUB3 converter",
+      "homepage": null,
+      "language": "Python",
+      "topics": [
+        "ebook",
+        "epub",
+        "epub3",
+        "llm",
+        "ocr",
+        "pdf",
+        "pdf-to-epub",
+        "vue"
+      ],
+      "license": null,
+      "stars": 284,
+      "forks": 15,
+      "createdAt": "2026-10-14T17:21:42Z",
+      "pushedAt": "2026-12-09T15:27:06Z",
+      "archived": false,
+      "rank": 4,
+      "rankDelta": null,
+      "starsDelta": null
+    },
+    {
       "id": 1390753642,
       "fullName": "xiaodou-official/xiaodou-market",
       "url": "https://github.com/xiaodou-official/xiaodou-market",
@@ -117,33 +144,6 @@
       "createdAt": "2026-09-27T12:06:01Z",
       "pushedAt": "2026-11-20T12:48:52Z",
       "archived": false,
-      "rank": 4,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
-      "id": 1419534861,
-      "fullName": "tajirhas9/pdf2epub-ai",
-      "url": "https://github.com/tajirhas9/pdf2epub-ai",
-      "description": "LLM-assisted PDF to reflowable EPUB3 converter",
-      "homepage": null,
-      "language": "Python",
-      "topics": [
-        "ebook",
-        "epub",
-        "epub3",
-        "llm",
-        "ocr",
-        "pdf",
-        "pdf-to-epub",
-        "vue"
-      ],
-      "license": null,
-      "stars": 221,
-      "forks": 11,
-      "createdAt": "2026-10-14T17:21:42Z",
-      "pushedAt": "2026-12-03T09:34:48Z",
-      "archived": false,
       "rank": 5,
       "rankDelta": null,
       "starsDelta": null
@@ -164,7 +164,7 @@
         "latex"
       ],
       "license": null,
-      "stars": 128,
+      "stars": 130,
       "forks": 11,
       "createdAt": "2026-11-27T02:01:45Z",
       "pushedAt": "2026-12-02T16:08:06Z",
@@ -204,7 +204,7 @@
       "stars": 104,
       "forks": 18,
       "createdAt": "2026-09-15T01:51:59Z",
-      "pushedAt": "2026-12-01T01:31:47Z",
+      "pushedAt": "2026-12-09T20:16:04Z",
       "archived": false,
       "rank": 7,
       "rankDelta": null,
@@ -326,6 +326,36 @@
       "pushedAt": "2026-11-13T13:54:46Z",
       "archived": false,
       "rank": 11,
+      "rankDelta": null,
+      "starsDelta": null
+    },
+    {
+      "id": 1486651419,
+      "fullName": "alchaincyf/antigravity-orange-book",
+      "url": "https://github.com/alchaincyf/antigravity-orange-book",
+      "description": "Google Antigravity从入门到上手 · 橙皮书系列 · 用一个小网站从零做到上线的agent工具实战手册",
+      "homepage": "https://www.huasheng.ai/orange-books/antigravity/",
+      "language": null,
+      "topics": [
+        "agentic-coding",
+        "ai-coding",
+        "antigravity",
+        "ebook",
+        "epub",
+        "gemini",
+        "google-antigravity",
+        "huasheng",
+        "orange-book",
+        "pdf",
+        "tutorial"
+      ],
+      "license": null,
+      "stars": 53,
+      "forks": 2,
+      "createdAt": "2026-12-07T06:43:27Z",
+      "pushedAt": "2026-12-08T04:46:05Z",
+      "archived": false,
+      "rank": 12,
       "rankDelta": null,
       "starsDelta": null
     }
