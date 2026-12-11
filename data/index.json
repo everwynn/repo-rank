@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T01:32:50.217Z",
+  "updatedAt": "2026-12-11T04:27:59.355Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -59,7 +59,7 @@
     },
     "php": {
       "total": 100,
-      "new": 38,
+      "new": 37,
       "active": 100
     },
     "ruby": {
@@ -69,7 +69,7 @@
     },
     "dart": {
       "total": 100,
-      "new": 84,
+      "new": 85,
       "active": 100
     },
     "scala": {
@@ -79,11 +79,11 @@
     },
     "zig": {
       "total": 100,
-      "new": 29,
+      "new": 30,
       "active": 46
     },
     "react": {
-      "total": 81
+      "total": 80
     },
     "vue": {
       "total": 82
@@ -95,7 +95,7 @@
       "total": 56
     },
     "svelte": {
-      "total": 81
+      "total": 80
     },
     "django": {
       "total": 79
@@ -120,7 +120,7 @@
     },
     "audio-processing": {
       "total": 100,
-      "new": 20
+      "new": 21
     },
     "podcast": {
       "total": 100,
@@ -128,7 +128,7 @@
     },
     "music": {
       "total": 100,
-      "new": 99
+      "new": 100
     },
     "mcp": {
       "total": 100,
