@@ -1,8 +1,8 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-11T04:27:59.355Z",
-  "totalFetched": 13,
+  "updatedAt": "2026-12-12T04:17:46.618Z",
+  "totalFetched": 12,
   "items": [
     {
       "id": 1450160937,
@@ -16,10 +16,10 @@
         "ebook"
       ],
       "license": "GPL-3.0",
-      "stars": 446,
+      "stars": 449,
       "forks": 26,
       "createdAt": "2026-11-08T09:56:44Z",
-      "pushedAt": "2026-12-10T18:08:00Z",
+      "pushedAt": "2026-12-11T19:31:01Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,
@@ -52,37 +52,6 @@
       "starsDelta": null
     },
     {
-      "id": 1367986547,
-      "fullName": "alchaincyf/3d-vibe-coding-handbook",
-      "url": "https://github.com/alchaincyf/3d-vibe-coding-handbook",
-      "description": "《3D Vibe Coding 手册》配套仓库：书的 HTML 版、demo 源码、工具脚本与资源包索引",
-      "homepage": "https://alchaincyf.github.io/3d-vibe-coding-handbook/",
-      "language": "HTML",
-      "topics": [
-        "3d",
-        "ai-3d",
-        "ai-coding",
-        "ebook",
-        "gltf",
-        "handbook",
-        "image-to-3d",
-        "orange-book",
-        "three-js",
-        "tripo",
-        "tutorial",
-        "vibe-coding"
-      ],
-      "license": null,
-      "stars": 321,
-      "forks": 54,
-      "createdAt": "2026-09-13T04:01:06Z",
-      "pushedAt": "2026-09-15T06:52:48Z",
-      "archived": false,
-      "rank": 3,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
       "id": 1419534861,
       "fullName": "tajirhas9/pdf2epub-ai",
       "url": "https://github.com/tajirhas9/pdf2epub-ai",
@@ -100,12 +69,12 @@
         "vue"
       ],
       "license": null,
-      "stars": 314,
-      "forks": 16,
+      "stars": 339,
+      "forks": 17,
       "createdAt": "2026-10-14T17:21:42Z",
       "pushedAt": "2026-12-10T09:50:03Z",
       "archived": false,
-      "rank": 4,
+      "rank": 3,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -144,7 +113,7 @@
       "createdAt": "2026-09-27T12:06:01Z",
       "pushedAt": "2026-11-20T12:48:52Z",
       "archived": false,
-      "rank": 5,
+      "rank": 4,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -169,7 +138,7 @@
       "createdAt": "2026-11-27T02:01:45Z",
       "pushedAt": "2026-12-02T16:08:06Z",
       "archived": false,
-      "rank": 6,
+      "rank": 5,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -201,12 +170,12 @@
         "study-guide"
       ],
       "license": null,
-      "stars": 105,
+      "stars": 108,
       "forks": 19,
       "createdAt": "2026-09-15T01:51:59Z",
       "pushedAt": "2026-12-09T20:16:04Z",
       "archived": false,
-      "rank": 7,
+      "rank": 6,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -239,11 +208,11 @@
       ],
       "license": "MIT",
       "stars": 89,
-      "forks": 16,
+      "forks": 17,
       "createdAt": "2026-10-03T13:36:54Z",
       "pushedAt": "2026-10-06T04:32:33Z",
       "archived": false,
-      "rank": 8,
+      "rank": 7,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -268,7 +237,7 @@
       "createdAt": "2026-10-22T14:00:11Z",
       "pushedAt": "2026-11-01T23:01:34Z",
       "archived": false,
-      "rank": 9,
+      "rank": 8,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -294,7 +263,7 @@
       "createdAt": "2026-11-04T04:47:27Z",
       "pushedAt": "2026-12-04T08:18:54Z",
       "archived": false,
-      "rank": 10,
+      "rank": 9,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -325,7 +294,7 @@
       "createdAt": "2026-09-19T16:21:55Z",
       "pushedAt": "2026-12-10T06:51:11Z",
       "archived": false,
-      "rank": 11,
+      "rank": 10,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -350,12 +319,12 @@
         "tutorial"
       ],
       "license": null,
-      "stars": 53,
+      "stars": 54,
       "forks": 2,
       "createdAt": "2026-12-07T06:43:27Z",
       "pushedAt": "2026-12-08T04:46:05Z",
       "archived": false,
-      "rank": 12,
+      "rank": 11,
       "rankDelta": null,
       "starsDelta": null
     }
