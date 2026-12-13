@@ -1,7 +1,7 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-12T04:17:46.618Z",
+  "updatedAt": "2026-12-13T02:59:03.722Z",
   "totalFetched": 12,
   "items": [
     {
@@ -16,10 +16,10 @@
         "ebook"
       ],
       "license": "GPL-3.0",
-      "stars": 449,
+      "stars": 450,
       "forks": 26,
       "createdAt": "2026-11-08T09:56:44Z",
-      "pushedAt": "2026-12-11T19:31:01Z",
+      "pushedAt": "2026-12-12T18:09:33Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,
@@ -69,8 +69,8 @@
         "vue"
       ],
       "license": null,
-      "stars": 339,
-      "forks": 17,
+      "stars": 350,
+      "forks": 18,
       "createdAt": "2026-10-14T17:21:42Z",
       "pushedAt": "2026-12-10T09:50:03Z",
       "archived": false,
@@ -133,7 +133,7 @@
         "latex"
       ],
       "license": null,
-      "stars": 130,
+      "stars": 131,
       "forks": 11,
       "createdAt": "2026-11-27T02:01:45Z",
       "pushedAt": "2026-12-02T16:08:06Z",
@@ -207,7 +207,7 @@
         "learning-by-doing"
       ],
       "license": "MIT",
-      "stars": 89,
+      "stars": 90,
       "forks": 17,
       "createdAt": "2026-10-03T13:36:54Z",
       "pushedAt": "2026-10-06T04:32:33Z",
