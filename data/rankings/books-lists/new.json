@@ -1,7 +1,7 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-15T08:43:44.080Z",
+  "updatedAt": "2026-12-16T05:04:18.611Z",
   "totalFetched": 12,
   "items": [
     {
@@ -16,10 +16,10 @@
         "ebook"
       ],
       "license": "GPL-3.0",
-      "stars": 467,
-      "forks": 28,
+      "stars": 471,
+      "forks": 29,
       "createdAt": "2026-11-08T09:56:44Z",
-      "pushedAt": "2026-12-14T19:11:16Z",
+      "pushedAt": "2026-12-15T23:02:38Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,
@@ -69,7 +69,7 @@
         "vue"
       ],
       "license": null,
-      "stars": 363,
+      "stars": 372,
       "forks": 19,
       "createdAt": "2026-10-14T17:21:42Z",
       "pushedAt": "2026-12-13T08:36:30Z",
@@ -170,8 +170,8 @@
         "learning-by-doing"
       ],
       "license": "MIT",
-      "stars": 92,
-      "forks": 17,
+      "stars": 93,
+      "forks": 18,
       "createdAt": "2026-10-03T13:36:54Z",
       "pushedAt": "2026-10-06T04:32:33Z",
       "archived": false,
@@ -196,7 +196,7 @@
         "memory"
       ],
       "license": null,
-      "stars": 85,
+      "stars": 86,
       "forks": 10,
       "createdAt": "2026-12-08T20:11:22Z",
       "pushedAt": "2026-12-14T11:15:33Z",
@@ -221,7 +221,7 @@
         "korean"
       ],
       "license": null,
-      "stars": 83,
+      "stars": 84,
       "forks": 15,
       "createdAt": "2026-10-22T14:00:11Z",
       "pushedAt": "2026-11-01T23:01:34Z",

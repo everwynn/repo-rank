@@ -1,7 +1,7 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-15T08:43:44.080Z",
+  "updatedAt": "2026-12-16T05:04:18.611Z",
   "totalFetched": 11,
   "items": [
     {
@@ -34,8 +34,8 @@
         "udemy-alternative"
       ],
       "license": "MIT",
-      "stars": 739,
-      "forks": 89,
+      "stars": 742,
+      "forks": 90,
       "createdAt": "2026-10-14T01:49:12Z",
       "pushedAt": "2026-12-10T19:51:27Z",
       "archived": false,
@@ -63,8 +63,8 @@
         "youtube"
       ],
       "license": "AGPL-3.0",
-      "stars": 431,
-      "forks": 68,
+      "stars": 432,
+      "forks": 69,
       "createdAt": "2026-11-16T11:22:42Z",
       "pushedAt": "2026-12-15T04:20:47Z",
       "archived": false,
@@ -128,7 +128,7 @@
         "whisper-cpp"
       ],
       "license": null,
-      "stars": 230,
+      "stars": 229,
       "forks": 1,
       "createdAt": "2026-09-24T17:31:47Z",
       "pushedAt": "2026-11-20T12:43:31Z",
@@ -220,7 +220,7 @@
       "stars": 72,
       "forks": 0,
       "createdAt": "2026-09-22T21:39:09Z",
-      "pushedAt": "2026-12-15T07:18:41Z",
+      "pushedAt": "2026-12-16T03:27:53Z",
       "archived": false,
       "rank": 7,
       "rankDelta": null,
@@ -341,10 +341,10 @@
         "sqlite"
       ],
       "license": "GPL-3.0",
-      "stars": 51,
+      "stars": 54,
       "forks": 2,
       "createdAt": "2026-10-28T04:03:05Z",
-      "pushedAt": "2026-12-15T08:07:40Z",
+      "pushedAt": "2026-12-15T10:32:18Z",
       "archived": false,
       "rank": 11,
       "rankDelta": null,
