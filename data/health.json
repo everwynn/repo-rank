@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:04:18.611Z",
+  "updatedAt": "2026-12-16T20:19:29.043Z",
   "queries": [
     {
       "categoryId": "go",
@@ -302,8 +302,8 @@
       "window": "new",
       "query": "language:Ruby created:>2026-09-17 stars:>=50",
       "status": "ok",
-      "fetched": 16,
-      "kept": 16
+      "fetched": 17,
+      "kept": 17
     },
     {
       "categoryId": "ruby",
@@ -326,8 +326,8 @@
       "window": "new",
       "query": "language:Dart created:>2026-09-17 stars:>=50",
       "status": "ok",
-      "fetched": 94,
-      "kept": 94
+      "fetched": 95,
+      "kept": 95
     },
     {
       "categoryId": "dart",
@@ -542,16 +542,16 @@
       "window": "new",
       "query": "topic:epub created:>2026-09-17 stars:>=50",
       "status": "ok",
-      "fetched": 27,
-      "kept": 27
+      "fetched": 28,
+      "kept": 28
     },
     {
       "categoryId": "ebook-tools",
       "window": "new",
       "query": "topic:ebook-reader created:>2026-09-17 stars:>=50",
       "status": "ok",
-      "fetched": 10,
-      "kept": 10
+      "fetched": 11,
+      "kept": 11
     },
     {
       "categoryId": "ebook-tools",
@@ -590,8 +590,8 @@
       "window": "new",
       "query": "topic:text-to-speech created:>2026-09-17 stars:>=50",
       "status": "ok",
-      "fetched": 79,
-      "kept": 79
+      "fetched": 80,
+      "kept": 80
     },
     {
       "categoryId": "tts",
@@ -646,8 +646,8 @@
       "window": "new",
       "query": "topic:dsp created:>2026-09-17 stars:>=50",
       "status": "ok",
-      "fetched": 12,
-      "kept": 12
+      "fetched": 13,
+      "kept": 13
     },
     {
       "categoryId": "audio-processing",
@@ -686,8 +686,8 @@
       "window": "new",
       "query": "topic:podcast created:>2026-09-17 stars:>=50",
       "status": "ok",
-      "fetched": 11,
-      "kept": 11
+      "fetched": 12,
+      "kept": 12
     },
     {
       "categoryId": "podcast",
@@ -854,8 +854,8 @@
       "window": "new",
       "query": "topic:agent-tools created:>2026-09-17 stars:>=50",
       "status": "ok",
-      "fetched": 18,
-      "kept": 18
+      "fetched": 19,
+      "kept": 19
     },
     {
       "categoryId": "agent-tools",
