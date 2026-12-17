@@ -1,7 +1,7 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-17T03:17:57.986Z",
+  "updatedAt": "2026-12-17T17:14:18.499Z",
   "totalFetched": 12,
   "items": [
     {
@@ -34,7 +34,7 @@
         "udemy-alternative"
       ],
       "license": "MIT",
-      "stars": 744,
+      "stars": 745,
       "forks": 91,
       "createdAt": "2026-10-14T01:49:12Z",
       "pushedAt": "2026-12-10T19:51:27Z",
@@ -63,7 +63,7 @@
         "youtube"
       ],
       "license": "AGPL-3.0",
-      "stars": 434,
+      "stars": 437,
       "forks": 69,
       "createdAt": "2026-11-16T11:22:42Z",
       "pushedAt": "2026-12-15T04:20:47Z",
@@ -156,8 +156,8 @@
         "transcription"
       ],
       "license": "AGPL-3.0",
-      "stars": 135,
-      "forks": 25,
+      "stars": 189,
+      "forks": 32,
       "createdAt": "2026-12-11T08:50:51Z",
       "pushedAt": "2026-12-16T16:29:59Z",
       "archived": false,
@@ -210,7 +210,7 @@
         "transcripts"
       ],
       "license": null,
-      "stars": 92,
+      "stars": 93,
       "forks": 40,
       "createdAt": "2026-11-16T20:17:27Z",
       "pushedAt": "2026-12-03T20:34:22Z",
@@ -248,7 +248,7 @@
       "stars": 72,
       "forks": 0,
       "createdAt": "2026-09-22T21:39:09Z",
-      "pushedAt": "2026-12-17T03:00:09Z",
+      "pushedAt": "2026-12-17T16:16:52Z",
       "archived": false,
       "rank": 8,
       "rankDelta": null,
@@ -325,6 +325,31 @@
       "starsDelta": null
     },
     {
+      "id": 1436579127,
+      "fullName": "ppoloskov/monstrobook",
+      "url": "https://github.com/ppoloskov/monstrobook",
+      "description": "Very fast, lightweight, drop-in rewrite of Audiobookshelf v2.38.0 in Go",
+      "homepage": null,
+      "language": "Go",
+      "topics": [
+        "audiobooks",
+        "audiobookshelf",
+        "go",
+        "podcast",
+        "self-hosted",
+        "sqlite"
+      ],
+      "license": "GPL-3.0",
+      "stars": 57,
+      "forks": 2,
+      "createdAt": "2026-10-28T04:03:05Z",
+      "pushedAt": "2026-12-15T10:32:18Z",
+      "archived": false,
+      "rank": 11,
+      "rankDelta": null,
+      "starsDelta": null
+    },
+    {
       "id": 1411529408,
       "fullName": "LeoLee0812/sunyuchen-alan-interview",
       "url": "https://github.com/LeoLee0812/sunyuchen-alan-interview",
@@ -348,31 +373,6 @@
       "forks": 7,
       "createdAt": "2026-10-09T08:33:03Z",
       "pushedAt": "2026-10-09T09:19:12Z",
-      "archived": false,
-      "rank": 11,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
-      "id": 1436579127,
-      "fullName": "ppoloskov/monstrobook",
-      "url": "https://github.com/ppoloskov/monstrobook",
-      "description": "Very fast, lightweight, drop-in rewrite of Audiobookshelf v2.38.0 in Go",
-      "homepage": null,
-      "language": "Go",
-      "topics": [
-        "audiobooks",
-        "audiobookshelf",
-        "go",
-        "podcast",
-        "self-hosted",
-        "sqlite"
-      ],
-      "license": "GPL-3.0",
-      "stars": 56,
-      "forks": 2,
-      "createdAt": "2026-10-28T04:03:05Z",
-      "pushedAt": "2026-12-15T10:32:18Z",
       "archived": false,
       "rank": 12,
       "rankDelta": null,

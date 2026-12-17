@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:17:57.986Z",
+  "updatedAt": "2026-12-17T17:14:18.499Z",
   "queries": [
     {
       "categoryId": "go",
@@ -326,8 +326,8 @@
       "window": "new",
       "query": "language:Dart created:>2026-09-18 stars:>=50",
       "status": "ok",
-      "fetched": 95,
-      "kept": 95
+      "fetched": 96,
+      "kept": 96
     },
     {
       "categoryId": "dart",
@@ -374,16 +374,16 @@
       "window": "new",
       "query": "language:Zig created:>2026-09-18 stars:>=50",
       "status": "ok",
-      "fetched": 30,
-      "kept": 30
+      "fetched": 31,
+      "kept": 31
     },
     {
       "categoryId": "zig",
       "window": "active",
       "query": "language:Zig pushed:>2026-12-10 stars:>=500",
       "status": "ok",
-      "fetched": 42,
-      "kept": 42
+      "fetched": 43,
+      "kept": 43
     },
     {
       "categoryId": "react",
@@ -510,8 +510,8 @@
       "window": "new",
       "query": "topic:ebook created:>2026-09-18 stars:>=50",
       "status": "ok",
-      "fetched": 7,
-      "kept": 7
+      "fetched": 8,
+      "kept": 8
     },
     {
       "categoryId": "ebook-tools",
@@ -590,8 +590,8 @@
       "window": "new",
       "query": "topic:text-to-speech created:>2026-09-18 stars:>=50",
       "status": "ok",
-      "fetched": 79,
-      "kept": 79
+      "fetched": 81,
+      "kept": 81
     },
     {
       "categoryId": "tts",
@@ -638,16 +638,16 @@
       "window": "new",
       "query": "topic:audio-processing created:>2026-09-18 stars:>=50",
       "status": "ok",
-      "fetched": 13,
-      "kept": 13
+      "fetched": 17,
+      "kept": 17
     },
     {
       "categoryId": "audio-processing",
       "window": "new",
       "query": "topic:dsp created:>2026-09-18 stars:>=50",
       "status": "ok",
-      "fetched": 16,
-      "kept": 16
+      "fetched": 17,
+      "kept": 17
     },
     {
       "categoryId": "audio-processing",
@@ -726,16 +726,16 @@
       "window": "new",
       "query": "topic:music-player created:>2026-09-18 stars:>=50",
       "status": "ok",
-      "fetched": 73,
-      "kept": 73
+      "fetched": 76,
+      "kept": 76
     },
     {
       "categoryId": "music",
       "window": "new",
       "query": "topic:spotify created:>2026-09-18 stars:>=50",
       "status": "ok",
-      "fetched": 49,
-      "kept": 49
+      "fetched": 54,
+      "kept": 54
     },
     {
       "categoryId": "mcp",
