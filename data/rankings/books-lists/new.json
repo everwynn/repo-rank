@@ -1,7 +1,7 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-16T20:19:29.043Z",
+  "updatedAt": "2026-12-17T03:17:57.986Z",
   "totalFetched": 12,
   "items": [
     {
@@ -16,7 +16,7 @@
         "ebook"
       ],
       "license": "GPL-3.0",
-      "stars": 472,
+      "stars": 473,
       "forks": 29,
       "createdAt": "2026-11-08T09:56:44Z",
       "pushedAt": "2026-12-16T14:21:21Z",

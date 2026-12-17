@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:19:29.043Z",
+  "updatedAt": "2026-12-17T03:17:57.986Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -59,12 +59,12 @@
     },
     "php": {
       "total": 100,
-      "new": 40,
+      "new": 39,
       "active": 100
     },
     "ruby": {
       "total": 100,
-      "new": 17,
+      "new": 15,
       "active": 100
     },
     "dart": {
@@ -80,7 +80,7 @@
     "zig": {
       "total": 100,
       "new": 30,
-      "active": 44
+      "active": 42
     },
     "react": {
       "total": 80
@@ -112,7 +112,7 @@
     },
     "ebook-tools": {
       "total": 100,
-      "new": 32
+      "new": 30
     },
     "tts": {
       "total": 100,
@@ -120,7 +120,7 @@
     },
     "audio-processing": {
       "total": 100,
-      "new": 20
+      "new": 24
     },
     "podcast": {
       "total": 100,

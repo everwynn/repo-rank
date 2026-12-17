@@ -1,7 +1,7 @@
 {
   "categoryId": "scala",
   "window": "new",
-  "updatedAt": "2026-12-16T20:19:29.043Z",
+  "updatedAt": "2026-12-17T03:17:57.986Z",
   "totalFetched": 2,
   "items": [
     {
@@ -13,10 +13,10 @@
       "language": "Scala",
       "topics": [],
       "license": "GPL-3.0",
-      "stars": 3038,
+      "stars": 3040,
       "forks": 176,
       "createdAt": "2026-09-23T01:55:23Z",
-      "pushedAt": "2026-12-16T06:48:21Z",
+      "pushedAt": "2026-12-17T03:12:36Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,
@@ -46,10 +46,10 @@
         "winecx"
       ],
       "license": "GPL-3.0",
-      "stars": 1161,
+      "stars": 1162,
       "forks": 169,
       "createdAt": "2026-10-20T03:13:58Z",
-      "pushedAt": "2026-12-16T19:25:24Z",
+      "pushedAt": "2026-12-17T02:58:48Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
