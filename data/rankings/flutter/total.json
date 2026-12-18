@@ -1,7 +1,7 @@
 {
   "categoryId": "flutter",
   "window": "total",
-  "updatedAt": "2026-12-17T17:14:18.499Z",
+  "updatedAt": "2026-12-18T02:25:47.392Z",
   "totalFetched": 66,
   "items": [
     {
@@ -33,10 +33,10 @@
         "windows"
       ],
       "license": "BSD-3-Clause",
-      "stars": 181665,
-      "forks": 31509,
+      "stars": 181676,
+      "forks": 31513,
       "createdAt": "2015-03-06T22:54:58Z",
-      "pushedAt": "2026-12-17T17:12:35Z",
+      "pushedAt": "2026-12-18T02:29:46Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,
@@ -56,8 +56,8 @@
         "flutter-apps"
       ],
       "license": "Apache-2.0",
-      "stars": 104521,
-      "forks": 6094,
+      "stars": 104577,
+      "forks": 6098,
       "createdAt": "2022-12-16T00:46:07Z",
       "pushedAt": "2026-12-14T16:11:33Z",
       "archived": false,
@@ -87,8 +87,8 @@
         "wiki"
       ],
       "license": "AGPL-3.0",
-      "stars": 80598,
-      "forks": 6500,
+      "stars": 80609,
+      "forks": 6502,
       "createdAt": "2021-06-16T12:56:48Z",
       "pushedAt": "2026-12-11T08:25:22Z",
       "archived": false,
@@ -115,8 +115,8 @@
         "vpn"
       ],
       "license": "GPL-3.0",
-      "stars": 70580,
-      "forks": 4734,
+      "stars": 70714,
+      "forks": 4743,
       "createdAt": "2023-08-15T07:47:22Z",
       "pushedAt": "2026-12-17T12:51:00Z",
       "archived": false,
@@ -152,7 +152,7 @@
         "resources"
       ],
       "license": null,
-      "stars": 62240,
+      "stars": 62245,
       "forks": 6957,
       "createdAt": "2017-05-07T11:45:27Z",
       "pushedAt": "2026-09-03T04:34:54Z",
@@ -182,10 +182,10 @@
         "llm"
       ],
       "license": "AGPL-3.0",
-      "stars": 61284,
-      "forks": 2377,
+      "stars": 61724,
+      "forks": 2398,
       "createdAt": "2026-10-25T08:09:52Z",
-      "pushedAt": "2026-12-17T16:43:55Z",
+      "pushedAt": "2026-12-18T01:24:11Z",
       "archived": false,
       "rank": 6,
       "rankDelta": null,
@@ -209,7 +209,7 @@
         "windows"
       ],
       "license": "GPL-3.0",
-      "stars": 46362,
+      "stars": 46375,
       "forks": 1625,
       "createdAt": "2024-05-09T01:56:22Z",
       "pushedAt": "2026-12-13T11:28:13Z",
@@ -248,7 +248,7 @@
         "yesplaymusic-plugin"
       ],
       "license": "GPL-3.0",
-      "stars": 34069,
+      "stars": 34072,
       "forks": 4688,
       "createdAt": "2020-10-09T10:04:21Z",
       "pushedAt": "2026-12-15T10:54:10Z",
@@ -284,10 +284,10 @@
         "zero-knowledge"
       ],
       "license": "AGPL-3.0",
-      "stars": 31139,
+      "stars": 31144,
       "forks": 2000,
       "createdAt": "2022-11-01T06:10:25Z",
-      "pushedAt": "2026-12-17T15:34:34Z",
+      "pushedAt": "2026-12-18T02:09:59Z",
       "archived": false,
       "rank": 9,
       "rankDelta": null,
@@ -335,7 +335,7 @@
         "flutter-widget"
       ],
       "license": null,
-      "stars": 22868,
+      "stars": 22867,
       "forks": 4762,
       "createdAt": "2019-09-02T08:36:18Z",
       "pushedAt": "2025-12-16T10:59:44Z",
@@ -360,7 +360,7 @@
         "windows"
       ],
       "license": "GPL-3.0",
-      "stars": 22269,
+      "stars": 22275,
       "forks": 1891,
       "createdAt": "2024-08-22T02:24:56Z",
       "pushedAt": "2026-12-16T04:28:39Z",
@@ -469,7 +469,7 @@
         "pixiv"
       ],
       "license": "GPL-3.0",
-      "stars": 13725,
+      "stars": 13728,
       "forks": 538,
       "createdAt": "2019-11-02T07:19:12Z",
       "pushedAt": "2026-12-13T15:24:48Z",
@@ -492,7 +492,7 @@
         "material-ui"
       ],
       "license": "GPL-3.0",
-      "stars": 13657,
+      "stars": 13655,
       "forks": 1062,
       "createdAt": "2023-04-18T02:14:12Z",
       "pushedAt": "2025-05-14T15:37:04Z",
@@ -555,7 +555,7 @@
       "stars": 12495,
       "forks": 3417,
       "createdAt": "2018-10-07T19:32:59Z",
-      "pushedAt": "2026-12-17T03:05:25Z",
+      "pushedAt": "2026-12-17T21:24:18Z",
       "archived": false,
       "rank": 19,
       "rankDelta": null,
@@ -578,7 +578,7 @@
         "windows-app"
       ],
       "license": "GPL-3.0",
-      "stars": 11669,
+      "stars": 11671,
       "forks": 731,
       "createdAt": "2024-09-29T08:15:57Z",
       "pushedAt": "2026-04-05T04:33:33Z",
@@ -636,7 +636,7 @@
         "hacktoberfest"
       ],
       "license": "MIT",
-      "stars": 10849,
+      "stars": 10850,
       "forks": 1079,
       "createdAt": "2017-10-22T03:01:50Z",
       "pushedAt": "2026-12-17T11:45:29Z",
@@ -658,7 +658,7 @@
         "flutter"
       ],
       "license": "MIT",
-      "stars": 9424,
+      "stars": 9423,
       "forks": 699,
       "createdAt": "2024-03-28T11:28:52Z",
       "pushedAt": "2026-10-17T12:57:09Z",
@@ -681,10 +681,10 @@
         "google"
       ],
       "license": "BSD-3-Clause",
-      "stars": 9282,
-      "forks": 4137,
+      "stars": 9283,
+      "forks": 4138,
       "createdAt": "2019-08-14T21:38:05Z",
-      "pushedAt": "2026-12-17T07:25:19Z",
+      "pushedAt": "2026-12-17T20:45:58Z",
       "archived": false,
       "rank": 24,
       "rankDelta": null,
@@ -720,10 +720,10 @@
         "windows"
       ],
       "license": "AGPL-3.0",
-      "stars": 9214,
-      "forks": 610,
+      "stars": 9217,
+      "forks": 611,
       "createdAt": "2021-09-13T06:23:19Z",
-      "pushedAt": "2026-12-17T07:45:34Z",
+      "pushedAt": "2026-12-17T22:18:41Z",
       "archived": false,
       "rank": 25,
       "rankDelta": null,
@@ -816,7 +816,7 @@
         "rust-lang"
       ],
       "license": "LGPL-3.0",
-      "stars": 8672,
+      "stars": 8679,
       "forks": 508,
       "createdAt": "2025-12-31T20:18:21Z",
       "pushedAt": "2026-12-05T20:25:50Z",
@@ -883,7 +883,7 @@
         "test-drive"
       ],
       "license": "Apache-2.0",
-      "stars": 8628,
+      "stars": 8629,
       "forks": 1745,
       "createdAt": "2019-06-12T13:10:34Z",
       "pushedAt": "2026-11-15T10:05:18Z",
@@ -918,7 +918,7 @@
         "rust-lang"
       ],
       "license": null,
-      "stars": 8543,
+      "stars": 8545,
       "forks": 493,
       "createdAt": "2021-07-27T01:25:07Z",
       "pushedAt": "2026-12-14T20:47:40Z",
@@ -1084,7 +1084,7 @@
         "youtube-player"
       ],
       "license": null,
-      "stars": 7154,
+      "stars": 7156,
       "forks": 397,
       "createdAt": "2023-02-12T16:36:03Z",
       "pushedAt": "2026-12-03T17:45:19Z",
@@ -1141,7 +1141,7 @@
         "web"
       ],
       "license": "MIT",
-      "stars": 7124,
+      "stars": 7123,
       "forks": 1982,
       "createdAt": "2021-05-03T05:37:39Z",
       "pushedAt": "2026-07-28T16:33:48Z",
@@ -1171,7 +1171,7 @@
       "stars": 6929,
       "forks": 1034,
       "createdAt": "2023-08-30T03:31:56Z",
-      "pushedAt": "2026-12-17T15:20:25Z",
+      "pushedAt": "2026-12-18T02:23:57Z",
       "archived": false,
       "rank": 41,
       "rankDelta": null,
@@ -1284,7 +1284,7 @@
         "manga"
       ],
       "license": "Apache-2.0",
-      "stars": 6007,
+      "stars": 6009,
       "forks": 215,
       "createdAt": "2022-03-17T06:05:30Z",
       "pushedAt": "2026-11-15T04:12:22Z",
@@ -1335,7 +1335,7 @@
         "windows"
       ],
       "license": "AGPL-3.0",
-      "stars": 5848,
+      "stars": 5851,
       "forks": 261,
       "createdAt": "2023-04-27T13:38:58Z",
       "pushedAt": "2025-12-05T14:04:55Z",
@@ -1364,7 +1364,7 @@
         "rust"
       ],
       "license": "MIT",
-      "stars": 5752,
+      "stars": 5756,
       "forks": 377,
       "createdAt": "2022-01-02T13:35:41Z",
       "pushedAt": "2026-12-14T20:34:16Z",
@@ -1400,7 +1400,7 @@
       ],
       "license": "BSD-3-Clause",
       "stars": 5679,
-      "forks": 278,
+      "forks": 279,
       "createdAt": "2019-08-04T08:30:52Z",
       "pushedAt": "2026-12-17T16:32:27Z",
       "archived": false,
@@ -1552,7 +1552,7 @@
         "speaking-practice"
       ],
       "license": null,
-      "stars": 5209,
+      "stars": 5210,
       "forks": 537,
       "createdAt": "2026-05-07T08:41:45Z",
       "pushedAt": "2026-12-16T17:02:35Z",
@@ -1585,7 +1585,7 @@
         "windows"
       ],
       "license": "GPL-3.0",
-      "stars": 5181,
+      "stars": 5184,
       "forks": 465,
       "createdAt": "2022-07-22T03:39:01Z",
       "pushedAt": "2026-12-15T02:43:30Z",
@@ -1615,7 +1615,7 @@
         "openharmony"
       ],
       "license": "AGPL-3.0",
-      "stars": 5044,
+      "stars": 5047,
       "forks": 585,
       "createdAt": "2025-08-29T08:57:55Z",
       "pushedAt": "2026-12-15T08:51:42Z",
@@ -1643,7 +1643,7 @@
         "webapp"
       ],
       "license": "GPL-3.0",
-      "stars": 4898,
+      "stars": 4899,
       "forks": 894,
       "createdAt": "2021-09-15T01:12:54Z",
       "pushedAt": "2026-03-09T01:35:16Z",
@@ -1712,8 +1712,8 @@
         "windows"
       ],
       "license": null,
-      "stars": 4855,
-      "forks": 266,
+      "stars": 4856,
+      "forks": 267,
       "createdAt": "2020-08-04T10:28:45Z",
       "pushedAt": "2026-12-14T17:43:55Z",
       "archived": false,
@@ -1814,8 +1814,8 @@
         "music"
       ],
       "license": "MPL-2.0",
-      "stars": 4679,
-      "forks": 357,
+      "stars": 4682,
+      "forks": 358,
       "createdAt": "2020-08-31T22:51:36Z",
       "pushedAt": "2026-12-17T03:07:19Z",
       "archived": false,
@@ -1852,7 +1852,7 @@
         "streaming"
       ],
       "license": "GPL-3.0",
-      "stars": 4585,
+      "stars": 4587,
       "forks": 460,
       "createdAt": "2021-12-05T09:28:35Z",
       "pushedAt": "2026-12-16T07:58:44Z",

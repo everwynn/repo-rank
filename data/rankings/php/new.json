@@ -1,8 +1,8 @@
 {
   "categoryId": "php",
   "window": "new",
-  "updatedAt": "2026-12-17T17:14:18.499Z",
-  "totalFetched": 39,
+  "updatedAt": "2026-12-18T02:25:47.392Z",
+  "totalFetched": 38,
   "items": [
     {
       "id": 1470430665,
@@ -19,7 +19,7 @@
         "freedomains"
       ],
       "license": null,
-      "stars": 2016,
+      "stars": 2023,
       "forks": 50,
       "createdAt": "2026-11-24T16:21:23Z",
       "pushedAt": "2026-12-17T15:57:29Z",
@@ -47,10 +47,10 @@
         "vps"
       ],
       "license": "AGPL-3.0",
-      "stars": 1435,
-      "forks": 148,
+      "stars": 1437,
+      "forks": 149,
       "createdAt": "2026-11-09T00:47:33Z",
-      "pushedAt": "2026-12-17T13:07:59Z",
+      "pushedAt": "2026-12-17T23:23:59Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
@@ -83,7 +83,7 @@
       "language": "PHP",
       "topics": [],
       "license": "MIT",
-      "stars": 293,
+      "stars": 294,
       "forks": 114,
       "createdAt": "2026-11-02T09:19:12Z",
       "pushedAt": "2026-12-03T13:40:45Z",
@@ -184,7 +184,7 @@
       "stars": 124,
       "forks": 6,
       "createdAt": "2026-09-24T16:08:57Z",
-      "pushedAt": "2026-12-17T11:45:07Z",
+      "pushedAt": "2026-12-17T23:49:44Z",
       "archived": false,
       "rank": 8,
       "rankDelta": null,
@@ -533,7 +533,7 @@
         "spatie"
       ],
       "license": "MIT",
-      "stars": 96,
+      "stars": 97,
       "forks": 3,
       "createdAt": "2026-11-17T12:04:48Z",
       "pushedAt": "2026-12-16T12:17:41Z",
@@ -570,7 +570,7 @@
       "topics": [],
       "license": null,
       "stars": 90,
-      "forks": 58,
+      "forks": 59,
       "createdAt": "2026-09-30T18:35:30Z",
       "pushedAt": "2026-12-17T16:48:31Z",
       "archived": false,
@@ -638,45 +638,6 @@
       "starsDelta": null
     },
     {
-      "id": 1377188363,
-      "fullName": "Code-Core-Next-Gen-Gaming-AI-Systems/goldsvet-casino-open-source-engine",
-      "url": "https://github.com/Code-Core-Next-Gen-Gaming-AI-Systems/goldsvet-casino-open-source-engine",
-      "description": "Enterprise Goldsvet crypto casino engine with 100% open-source code, 2500 local slots + API, sportsbook module, and zero-fee local blockchain payments.",
-      "homepage": "https://mintscripts.net/market/73-mint-scripts-engine-kripto-kazino-laravel-open-source.html",
-      "language": "PHP",
-      "topics": [
-        "betting-software",
-        "casino-gaming-platform",
-        "casino-slots-setup",
-        "casino-slots-slot-machines",
-        "gambling-script",
-        "gambling-software",
-        "gambling-website-source-code",
-        "goldsvet",
-        "goldsvet-10",
-        "goldsvet-games",
-        "goldsvet-script",
-        "goldsvet-source-code",
-        "goldsvetsports",
-        "igaming-software",
-        "pragmatic",
-        "pragmatic-play",
-        "pragmatic-play-for-goldsvet",
-        "pragmatic-play-slot",
-        "pragmatic-play-slots",
-        "web3-gaming"
-      ],
-      "license": "MIT",
-      "stars": 81,
-      "forks": 38,
-      "createdAt": "2026-09-19T13:28:28Z",
-      "pushedAt": "2026-10-13T19:07:42Z",
-      "archived": false,
-      "rank": 30,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
       "id": 1492411704,
       "fullName": "CodeByPinar/damga",
       "url": "https://github.com/CodeByPinar/damga",
@@ -711,7 +672,7 @@
       "createdAt": "2026-12-11T08:46:44Z",
       "pushedAt": "2026-12-11T18:51:08Z",
       "archived": false,
-      "rank": 31,
+      "rank": 30,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -729,7 +690,7 @@
       "createdAt": "2026-12-07T13:10:57Z",
       "pushedAt": "2026-12-15T17:35:02Z",
       "archived": false,
-      "rank": 32,
+      "rank": 31,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -747,7 +708,7 @@
       "createdAt": "2026-10-20T15:30:34Z",
       "pushedAt": "2026-10-21T04:13:16Z",
       "archived": false,
-      "rank": 33,
+      "rank": 32,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -781,12 +742,12 @@
         "vat"
       ],
       "license": "MIT",
-      "stars": 55,
+      "stars": 56,
       "forks": 0,
       "createdAt": "2026-11-30T20:59:20Z",
       "pushedAt": "2026-12-17T01:34:20Z",
       "archived": false,
-      "rank": 34,
+      "rank": 33,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -825,7 +786,7 @@
       "createdAt": "2026-10-15T12:11:31Z",
       "pushedAt": "2026-12-14T16:07:50Z",
       "archived": false,
-      "rank": 35,
+      "rank": 34,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -848,7 +809,7 @@
       "createdAt": "2026-10-29T07:42:45Z",
       "pushedAt": "2026-11-29T08:35:08Z",
       "archived": false,
-      "rank": 36,
+      "rank": 35,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -887,7 +848,7 @@
       "createdAt": "2026-10-15T13:49:17Z",
       "pushedAt": "2026-11-27T09:55:54Z",
       "archived": false,
-      "rank": 37,
+      "rank": 36,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -914,7 +875,7 @@
       "createdAt": "2026-11-06T10:44:21Z",
       "pushedAt": "2026-12-17T03:58:09Z",
       "archived": false,
-      "rank": 38,
+      "rank": 37,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -932,7 +893,7 @@
       "createdAt": "2026-10-08T08:30:23Z",
       "pushedAt": "2026-12-08T13:58:54Z",
       "archived": false,
-      "rank": 39,
+      "rank": 38,
       "rankDelta": null,
       "starsDelta": null
     }
