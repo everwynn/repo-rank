@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:25:47.392Z",
+  "updatedAt": "2026-12-18T16:48:55.156Z",
   "queries": [
     {
       "categoryId": "go",
@@ -302,8 +302,8 @@
       "window": "new",
       "query": "language:Ruby created:>2026-09-19 stars:>=50",
       "status": "ok",
-      "fetched": 16,
-      "kept": 16
+      "fetched": 17,
+      "kept": 17
     },
     {
       "categoryId": "ruby",
@@ -326,8 +326,8 @@
       "window": "new",
       "query": "language:Dart created:>2026-09-19 stars:>=50",
       "status": "ok",
-      "fetched": 96,
-      "kept": 96
+      "fetched": 97,
+      "kept": 97
     },
     {
       "categoryId": "dart",
@@ -382,8 +382,8 @@
       "window": "active",
       "query": "language:Zig pushed:>2026-12-11 stars:>=500",
       "status": "ok",
-      "fetched": 43,
-      "kept": 43
+      "fetched": 44,
+      "kept": 44
     },
     {
       "categoryId": "react",
@@ -423,7 +423,7 @@
       "query": "topic:svelte",
       "status": "ok",
       "fetched": 100,
-      "kept": 81
+      "kept": 80
     },
     {
       "categoryId": "django",
@@ -431,7 +431,7 @@
       "query": "topic:django",
       "status": "ok",
       "fetched": 100,
-      "kept": 79
+      "kept": 78
     },
     {
       "categoryId": "spring-boot",
@@ -447,7 +447,7 @@
       "query": "topic:flutter",
       "status": "ok",
       "fetched": 100,
-      "kept": 66
+      "kept": 65
     },
     {
       "categoryId": "books-lists",
@@ -590,16 +590,16 @@
       "window": "new",
       "query": "topic:text-to-speech created:>2026-09-19 stars:>=50",
       "status": "ok",
-      "fetched": 81,
-      "kept": 81
+      "fetched": 82,
+      "kept": 82
     },
     {
       "categoryId": "tts",
       "window": "new",
       "query": "topic:tts created:>2026-09-19 stars:>=50",
       "status": "ok",
-      "fetched": 54,
-      "kept": 54
+      "fetched": 55,
+      "kept": 55
     },
     {
       "categoryId": "tts",
@@ -726,16 +726,16 @@
       "window": "new",
       "query": "topic:music-player created:>2026-09-19 stars:>=50",
       "status": "ok",
-      "fetched": 76,
-      "kept": 76
+      "fetched": 77,
+      "kept": 77
     },
     {
       "categoryId": "music",
       "window": "new",
       "query": "topic:spotify created:>2026-09-19 stars:>=50",
       "status": "ok",
-      "fetched": 54,
-      "kept": 54
+      "fetched": 53,
+      "kept": 53
     },
     {
       "categoryId": "mcp",
@@ -846,8 +846,8 @@
       "window": "new",
       "query": "topic:llm-agent created:>2026-09-19 stars:>=50",
       "status": "ok",
-      "fetched": 26,
-      "kept": 26
+      "fetched": 28,
+      "kept": 28
     },
     {
       "categoryId": "agent-tools",
