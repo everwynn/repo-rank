@@ -1,7 +1,7 @@
 {
   "categoryId": "scala",
   "window": "new",
-  "updatedAt": "2026-12-18T16:48:55.156Z",
+  "updatedAt": "2026-12-19T02:16:05.844Z",
   "totalFetched": 2,
   "items": [
     {
@@ -13,8 +13,8 @@
       "language": "Scala",
       "topics": [],
       "license": "GPL-3.0",
-      "stars": 3050,
-      "forks": 176,
+      "stars": 3053,
+      "forks": 177,
       "createdAt": "2026-09-23T01:55:23Z",
       "pushedAt": "2026-12-18T05:00:36Z",
       "archived": false,
@@ -47,9 +47,9 @@
       ],
       "license": "GPL-3.0",
       "stars": 1171,
-      "forks": 171,
+      "forks": 172,
       "createdAt": "2026-10-20T03:13:58Z",
-      "pushedAt": "2026-12-18T16:25:50Z",
+      "pushedAt": "2026-12-19T01:26:05Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
