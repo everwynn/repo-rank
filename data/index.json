@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:16:05.844Z",
+  "updatedAt": "2026-12-19T15:56:02.555Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -59,7 +59,7 @@
     },
     "php": {
       "total": 100,
-      "new": 55,
+      "new": 100,
       "active": 100
     },
     "ruby": {
@@ -112,7 +112,7 @@
     },
     "ebook-tools": {
       "total": 100,
-      "new": 29
+      "new": 30
     },
     "tts": {
       "total": 100,
