@@ -1,7 +1,7 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-21T02:14:06.555Z",
+  "updatedAt": "2026-12-21T20:17:12.891Z",
   "totalFetched": 12,
   "items": [
     {
@@ -34,7 +34,7 @@
         "udemy-alternative"
       ],
       "license": "MIT",
-      "stars": 754,
+      "stars": 756,
       "forks": 91,
       "createdAt": "2026-10-14T01:49:12Z",
       "pushedAt": "2026-12-10T19:51:27Z",
@@ -63,7 +63,7 @@
         "youtube"
       ],
       "license": "AGPL-3.0",
-      "stars": 443,
+      "stars": 445,
       "forks": 68,
       "createdAt": "2026-11-16T11:22:42Z",
       "pushedAt": "2026-12-15T04:20:47Z",
@@ -117,10 +117,10 @@
         "transcription"
       ],
       "license": "AGPL-3.0",
-      "stars": 246,
-      "forks": 47,
+      "stars": 255,
+      "forks": 48,
       "createdAt": "2026-12-11T08:50:51Z",
-      "pushedAt": "2026-12-21T00:55:47Z",
+      "pushedAt": "2026-12-21T18:42:44Z",
       "archived": false,
       "rank": 4,
       "rankDelta": null,
@@ -210,10 +210,10 @@
         "transcripts"
       ],
       "license": null,
-      "stars": 93,
+      "stars": 95,
       "forks": 40,
       "createdAt": "2026-11-16T20:17:27Z",
-      "pushedAt": "2026-12-03T20:34:22Z",
+      "pushedAt": "2026-12-21T17:06:54Z",
       "archived": false,
       "rank": 7,
       "rankDelta": null,
@@ -249,10 +249,10 @@
         "stock-market"
       ],
       "license": "MIT",
-      "stars": 69,
+      "stars": 72,
       "forks": 5,
       "createdAt": "2026-12-08T13:39:11Z",
-      "pushedAt": "2026-12-20T16:13:36Z",
+      "pushedAt": "2026-12-21T13:53:02Z",
       "archived": false,
       "rank": 8,
       "rankDelta": null,
@@ -345,7 +345,7 @@
       ],
       "license": "GPL-3.0",
       "stars": 59,
-      "forks": 2,
+      "forks": 3,
       "createdAt": "2026-10-28T04:03:05Z",
       "pushedAt": "2026-12-15T10:32:18Z",
       "archived": false,
