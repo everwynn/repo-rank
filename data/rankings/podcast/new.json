@@ -1,7 +1,7 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-22T03:57:26.286Z",
+  "updatedAt": "2026-12-22T17:59:40.105Z",
   "totalFetched": 12,
   "items": [
     {
@@ -34,7 +34,7 @@
         "udemy-alternative"
       ],
       "license": "MIT",
-      "stars": 756,
+      "stars": 757,
       "forks": 91,
       "createdAt": "2026-10-14T01:49:12Z",
       "pushedAt": "2026-12-10T19:51:27Z",
@@ -63,8 +63,8 @@
         "youtube"
       ],
       "license": "AGPL-3.0",
-      "stars": 445,
-      "forks": 68,
+      "stars": 446,
+      "forks": 69,
       "createdAt": "2026-11-16T11:22:42Z",
       "pushedAt": "2026-12-15T04:20:47Z",
       "archived": false,
@@ -91,10 +91,10 @@
         "transcription"
       ],
       "license": "AGPL-3.0",
-      "stars": 270,
-      "forks": 50,
+      "stars": 354,
+      "forks": 61,
       "createdAt": "2026-12-11T08:50:51Z",
-      "pushedAt": "2026-12-22T00:46:35Z",
+      "pushedAt": "2026-12-22T17:41:34Z",
       "archived": false,
       "rank": 3,
       "rankDelta": null,
@@ -210,7 +210,7 @@
         "transcripts"
       ],
       "license": null,
-      "stars": 95,
+      "stars": 96,
       "forks": 40,
       "createdAt": "2026-11-16T20:17:27Z",
       "pushedAt": "2026-12-21T17:06:54Z",
@@ -250,7 +250,7 @@
       ],
       "license": "MIT",
       "stars": 74,
-      "forks": 5,
+      "forks": 6,
       "createdAt": "2026-12-08T13:39:11Z",
       "pushedAt": "2026-12-21T13:53:02Z",
       "archived": false,
@@ -289,7 +289,7 @@
       ],
       "license": "MIT",
       "stars": 68,
-      "forks": 26,
+      "forks": 27,
       "createdAt": "2026-10-30T10:30:27Z",
       "pushedAt": "2026-11-11T17:15:46Z",
       "archived": false,
@@ -332,7 +332,7 @@
       "id": 1436579127,
       "fullName": "ppoloskov/monstrobook",
       "url": "https://github.com/ppoloskov/monstrobook",
-      "description": "Very fast, lightweight, drop-in rewrite of Audiobookshelf v2.38.0 in Go",
+      "description": "Very fast and lightweight drop-in rewrite of Audiobookshelf v3.0.0 in Go",
       "homepage": null,
       "language": "Go",
       "topics": [
@@ -344,7 +344,7 @@
         "sqlite"
       ],
       "license": "GPL-3.0",
-      "stars": 59,
+      "stars": 60,
       "forks": 3,
       "createdAt": "2026-10-28T04:03:05Z",
       "pushedAt": "2026-12-22T04:01:26Z",
