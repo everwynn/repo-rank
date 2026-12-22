@@ -1,7 +1,7 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-21T20:17:12.891Z",
+  "updatedAt": "2026-12-22T03:57:26.286Z",
   "totalFetched": 12,
   "items": [
     {
@@ -73,6 +73,34 @@
       "starsDelta": null
     },
     {
+      "id": 1492415851,
+      "fullName": "joeseesun/sip",
+      "url": "https://github.com/joeseesun/sip",
+      "description": "Sip 细品 · 在 Mac 上读 RSS 和电子书，逐句听播客，重温划线与生词。 | A native macOS reader for RSS, ebooks and podcasts with bilingual transcripts and AI assistance.",
+      "homepage": "https://sip.qiaomu.ai/",
+      "language": "Rust",
+      "topics": [
+        "apple-silicon",
+        "bilingual-subtitles",
+        "ebook-reader",
+        "epub",
+        "macos",
+        "podcast",
+        "rss-reader",
+        "rust",
+        "transcription"
+      ],
+      "license": "AGPL-3.0",
+      "stars": 270,
+      "forks": 50,
+      "createdAt": "2026-12-11T08:50:51Z",
+      "pushedAt": "2026-12-22T00:46:35Z",
+      "archived": false,
+      "rank": 3,
+      "rankDelta": null,
+      "starsDelta": null
+    },
+    {
       "id": 1424548693,
       "fullName": "joeseesun/lexfridman-cn",
       "url": "https://github.com/joeseesun/lexfridman-cn",
@@ -93,34 +121,6 @@
       "forks": 34,
       "createdAt": "2026-10-18T15:55:16Z",
       "pushedAt": "2026-12-02T17:03:40Z",
-      "archived": false,
-      "rank": 3,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
-      "id": 1492415851,
-      "fullName": "joeseesun/sip",
-      "url": "https://github.com/joeseesun/sip",
-      "description": "Sip 细品 · 在 Mac 上读 RSS 和电子书，逐句听播客，重温划线与生词。 | A native macOS reader for RSS, ebooks and podcasts with bilingual transcripts and AI assistance.",
-      "homepage": "https://sip.qiaomu.ai/",
-      "language": "Rust",
-      "topics": [
-        "apple-silicon",
-        "bilingual-subtitles",
-        "ebook-reader",
-        "epub",
-        "macos",
-        "podcast",
-        "rss-reader",
-        "rust",
-        "transcription"
-      ],
-      "license": "AGPL-3.0",
-      "stars": 255,
-      "forks": 48,
-      "createdAt": "2026-12-11T08:50:51Z",
-      "pushedAt": "2026-12-21T18:42:44Z",
       "archived": false,
       "rank": 4,
       "rankDelta": null,
@@ -249,7 +249,7 @@
         "stock-market"
       ],
       "license": "MIT",
-      "stars": 72,
+      "stars": 74,
       "forks": 5,
       "createdAt": "2026-12-08T13:39:11Z",
       "pushedAt": "2026-12-21T13:53:02Z",
@@ -288,7 +288,7 @@
         "youtube"
       ],
       "license": "MIT",
-      "stars": 67,
+      "stars": 68,
       "forks": 26,
       "createdAt": "2026-10-30T10:30:27Z",
       "pushedAt": "2026-11-11T17:15:46Z",
@@ -347,7 +347,7 @@
       "stars": 59,
       "forks": 3,
       "createdAt": "2026-10-28T04:03:05Z",
-      "pushedAt": "2026-12-15T10:32:18Z",
+      "pushedAt": "2026-12-22T04:01:26Z",
       "archived": false,
       "rank": 11,
       "rankDelta": null,
