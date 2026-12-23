@@ -1,7 +1,7 @@
 {
   "categoryId": "scala",
   "window": "new",
-  "updatedAt": "2026-12-23T03:21:59.552Z",
+  "updatedAt": "2026-12-23T17:55:31.573Z",
   "totalFetched": 1,
   "items": [
     {
@@ -29,9 +29,9 @@
       ],
       "license": "GPL-3.0",
       "stars": 1199,
-      "forks": 172,
+      "forks": 171,
       "createdAt": "2026-10-20T03:13:58Z",
-      "pushedAt": "2026-12-23T02:28:15Z",
+      "pushedAt": "2026-12-23T17:25:36Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,

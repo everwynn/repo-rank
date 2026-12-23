@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:21:59.552Z",
+  "updatedAt": "2026-12-23T17:55:31.573Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -108,11 +108,11 @@
     },
     "books-lists": {
       "total": 100,
-      "new": 12
+      "new": 13
     },
     "ebook-tools": {
       "total": 100,
-      "new": 28
+      "new": 30
     },
     "tts": {
       "total": 100,
@@ -120,7 +120,7 @@
     },
     "audio-processing": {
       "total": 100,
-      "new": 33
+      "new": 34
     },
     "podcast": {
       "total": 100,
@@ -128,7 +128,7 @@
     },
     "music": {
       "total": 100,
-      "new": 96
+      "new": 99
     },
     "mcp": {
       "total": 100,
