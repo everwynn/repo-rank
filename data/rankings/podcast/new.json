@@ -1,8 +1,8 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-22T17:59:40.105Z",
-  "totalFetched": 12,
+  "updatedAt": "2026-12-23T03:21:59.552Z",
+  "totalFetched": 11,
   "items": [
     {
       "id": 1418226869,
@@ -34,7 +34,7 @@
         "udemy-alternative"
       ],
       "license": "MIT",
-      "stars": 757,
+      "stars": 758,
       "forks": 91,
       "createdAt": "2026-10-14T01:49:12Z",
       "pushedAt": "2026-12-10T19:51:27Z",
@@ -91,10 +91,10 @@
         "transcription"
       ],
       "license": "AGPL-3.0",
-      "stars": 354,
-      "forks": 61,
+      "stars": 375,
+      "forks": 64,
       "createdAt": "2026-12-11T08:50:51Z",
-      "pushedAt": "2026-12-22T17:41:34Z",
+      "pushedAt": "2026-12-23T02:16:44Z",
       "archived": false,
       "rank": 3,
       "rankDelta": null,
@@ -127,45 +127,6 @@
       "starsDelta": null
     },
     {
-      "id": 1386049876,
-      "fullName": "B0yko/tern",
-      "url": "https://github.com/B0yko/tern",
-      "description": "Search a video archive by what was said, what was on screen, or what the scene looked like.",
-      "homepage": "https://boiko.ai/work/tern/",
-      "language": "Python",
-      "topics": [
-        "apple-silicon",
-        "apple-vision",
-        "chromadb",
-        "fastapi",
-        "fcpxml",
-        "ffmpeg",
-        "local-first",
-        "macos",
-        "multimodal-search",
-        "ocr",
-        "podcast",
-        "semantic-search",
-        "siglip",
-        "speech-to-text",
-        "sqlite-fts5",
-        "tauri",
-        "vector-search",
-        "video-search",
-        "whisper",
-        "whisper-cpp"
-      ],
-      "license": null,
-      "stars": 227,
-      "forks": 1,
-      "createdAt": "2026-09-24T17:31:47Z",
-      "pushedAt": "2026-11-20T12:43:31Z",
-      "archived": false,
-      "rank": 5,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
       "id": 1459769414,
       "fullName": "andyhuo520/beanpod",
       "url": "https://github.com/andyhuo520/beanpod",
@@ -190,7 +151,7 @@
       "createdAt": "2026-11-16T08:56:19Z",
       "pushedAt": "2026-11-18T03:25:32Z",
       "archived": false,
-      "rank": 6,
+      "rank": 5,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -215,7 +176,7 @@
       "createdAt": "2026-11-16T20:17:27Z",
       "pushedAt": "2026-12-21T17:06:54Z",
       "archived": false,
-      "rank": 7,
+      "rank": 6,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -254,7 +215,7 @@
       "createdAt": "2026-12-08T13:39:11Z",
       "pushedAt": "2026-12-21T13:53:02Z",
       "archived": false,
-      "rank": 8,
+      "rank": 7,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -288,12 +249,12 @@
         "youtube"
       ],
       "license": "MIT",
-      "stars": 68,
+      "stars": 69,
       "forks": 27,
       "createdAt": "2026-10-30T10:30:27Z",
       "pushedAt": "2026-11-11T17:15:46Z",
       "archived": false,
-      "rank": 9,
+      "rank": 8,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -324,7 +285,7 @@
       "createdAt": "2026-11-12T09:55:17Z",
       "pushedAt": "2026-11-12T13:02:22Z",
       "archived": false,
-      "rank": 10,
+      "rank": 9,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -349,7 +310,7 @@
       "createdAt": "2026-10-28T04:03:05Z",
       "pushedAt": "2026-12-22T04:01:26Z",
       "archived": false,
-      "rank": 11,
+      "rank": 10,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -378,7 +339,7 @@
       "createdAt": "2026-10-09T08:33:03Z",
       "pushedAt": "2026-10-09T09:19:12Z",
       "archived": false,
-      "rank": 12,
+      "rank": 11,
       "rankDelta": null,
       "starsDelta": null
     }
