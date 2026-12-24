@@ -1,7 +1,7 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-23T17:55:31.573Z",
+  "updatedAt": "2026-12-24T03:22:32.913Z",
   "totalFetched": 11,
   "items": [
     {
@@ -34,8 +34,8 @@
         "udemy-alternative"
       ],
       "license": "MIT",
-      "stars": 759,
-      "forks": 91,
+      "stars": 760,
+      "forks": 90,
       "createdAt": "2026-10-14T01:49:12Z",
       "pushedAt": "2026-12-10T19:51:27Z",
       "archived": false,
@@ -91,10 +91,10 @@
         "transcription"
       ],
       "license": "AGPL-3.0",
-      "stars": 402,
-      "forks": 69,
+      "stars": 407,
+      "forks": 70,
       "createdAt": "2026-12-11T08:50:51Z",
-      "pushedAt": "2026-12-23T04:35:33Z",
+      "pushedAt": "2026-12-24T02:05:39Z",
       "archived": false,
       "rank": 3,
       "rankDelta": null,
@@ -210,7 +210,7 @@
         "stock-market"
       ],
       "license": "MIT",
-      "stars": 74,
+      "stars": 75,
       "forks": 6,
       "createdAt": "2026-12-08T13:39:11Z",
       "pushedAt": "2026-12-21T13:53:02Z",
@@ -335,7 +335,7 @@
       ],
       "license": null,
       "stars": 56,
-      "forks": 7,
+      "forks": 8,
       "createdAt": "2026-10-09T08:33:03Z",
       "pushedAt": "2026-10-09T09:19:12Z",
       "archived": false,

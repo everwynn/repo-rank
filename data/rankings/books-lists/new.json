@@ -1,8 +1,8 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-23T17:55:31.573Z",
-  "totalFetched": 14,
+  "updatedAt": "2026-12-24T03:22:32.913Z",
+  "totalFetched": 15,
   "items": [
     {
       "id": 1450160937,
@@ -17,7 +17,7 @@
       ],
       "license": "GPL-3.0",
       "stars": 479,
-      "forks": 30,
+      "forks": 31,
       "createdAt": "2026-11-08T09:56:44Z",
       "pushedAt": "2026-12-23T09:57:09Z",
       "archived": false,
@@ -245,6 +245,45 @@
       "starsDelta": null
     },
     {
+      "id": 1507880728,
+      "fullName": "commitsoft435/pieces-os",
+      "url": "https://github.com/commitsoft435/pieces-os",
+      "description": "Pieces OS, used by developers to hold local work context, runs as a Windows companion with a long-term memory store and an on-device search layer for saved snippets.",
+      "homepage": "https://commitsoft435.github.io/pieces-os/",
+      "language": "Rust",
+      "topics": [
+        "animation",
+        "book",
+        "ios",
+        "opengl",
+        "operating-system",
+        "os",
+        "ostep",
+        "pieces",
+        "pieces-os",
+        "pieces-os-advanced-tutorial",
+        "pieces-os-basics",
+        "pieces-os-for-beginners",
+        "pieces-os-new-version",
+        "pieces-os-setup-guide",
+        "pieces-os-tutorial",
+        "pieces-os-workflow-tips",
+        "research",
+        "snapshots",
+        "uikit",
+        "yalantis"
+      ],
+      "license": null,
+      "stars": 85,
+      "forks": 0,
+      "createdAt": "2026-12-22T23:46:31Z",
+      "pushedAt": "2026-12-23T00:09:33Z",
+      "archived": false,
+      "rank": 9,
+      "rankDelta": null,
+      "starsDelta": null
+    },
+    {
       "id": 1429824275,
       "fullName": "hollobit/ai-native",
       "url": "https://github.com/hollobit/ai-native",
@@ -265,7 +304,7 @@
       "createdAt": "2026-10-22T14:00:11Z",
       "pushedAt": "2026-11-01T23:01:34Z",
       "archived": false,
-      "rank": 9,
+      "rank": 10,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -291,7 +330,7 @@
       "createdAt": "2026-11-04T04:47:27Z",
       "pushedAt": "2026-12-04T08:18:54Z",
       "archived": false,
-      "rank": 10,
+      "rank": 11,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -321,7 +360,7 @@
       "createdAt": "2026-12-07T06:43:27Z",
       "pushedAt": "2026-12-08T04:46:05Z",
       "archived": false,
-      "rank": 11,
+      "rank": 12,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -349,7 +388,7 @@
       "createdAt": "2026-11-25T18:00:42Z",
       "pushedAt": "2026-12-23T11:04:10Z",
       "archived": false,
-      "rank": 12,
+      "rank": 13,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -376,7 +415,7 @@
       "createdAt": "2026-10-13T06:28:05Z",
       "pushedAt": "2026-12-21T12:45:17Z",
       "archived": false,
-      "rank": 13,
+      "rank": 14,
       "rankDelta": null,
       "starsDelta": null
     }
