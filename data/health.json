@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:22:32.913Z",
+  "updatedAt": "2026-12-24T17:47:36.320Z",
   "queries": [
     {
       "categoryId": "go",
@@ -326,8 +326,8 @@
       "window": "new",
       "query": "language:Dart created:>2026-09-25 stars:>=50",
       "status": "ok",
-      "fetched": 96,
-      "kept": 96
+      "fetched": 99,
+      "kept": 99
     },
     {
       "categoryId": "dart",
@@ -382,8 +382,8 @@
       "window": "active",
       "query": "language:Zig pushed:>2026-12-17 stars:>=500",
       "status": "ok",
-      "fetched": 36,
-      "kept": 36
+      "fetched": 39,
+      "kept": 39
     },
     {
       "categoryId": "react",
@@ -431,7 +431,7 @@
       "query": "topic:django",
       "status": "ok",
       "fetched": 100,
-      "kept": 78
+      "kept": 79
     },
     {
       "categoryId": "spring-boot",
@@ -638,16 +638,16 @@
       "window": "new",
       "query": "topic:audio-processing created:>2026-09-25 stars:>=50",
       "status": "ok",
-      "fetched": 34,
-      "kept": 34
+      "fetched": 35,
+      "kept": 35
     },
     {
       "categoryId": "audio-processing",
       "window": "new",
       "query": "topic:dsp created:>2026-09-25 stars:>=50",
       "status": "ok",
-      "fetched": 22,
-      "kept": 22
+      "fetched": 21,
+      "kept": 21
     },
     {
       "categoryId": "audio-processing",
@@ -734,8 +734,8 @@
       "window": "new",
       "query": "topic:spotify created:>2026-09-25 stars:>=50",
       "status": "ok",
-      "fetched": 36,
-      "kept": 36
+      "fetched": 34,
+      "kept": 34
     },
     {
       "categoryId": "mcp",
@@ -846,8 +846,8 @@
       "window": "new",
       "query": "topic:llm-agent created:>2026-09-25 stars:>=50",
       "status": "ok",
-      "fetched": 27,
-      "kept": 27
+      "fetched": 29,
+      "kept": 29
     },
     {
       "categoryId": "agent-tools",
