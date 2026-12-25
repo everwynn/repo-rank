@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:11:12.382Z",
+  "updatedAt": "2026-12-25T17:49:18.019Z",
   "queries": [
     {
       "categoryId": "go",
@@ -326,8 +326,8 @@
       "window": "new",
       "query": "language:Dart created:>2026-09-26 stars:>=50",
       "status": "ok",
-      "fetched": 96,
-      "kept": 96
+      "fetched": 100,
+      "kept": 100
     },
     {
       "categoryId": "dart",
@@ -382,8 +382,8 @@
       "window": "active",
       "query": "language:Zig pushed:>2026-12-18 stars:>=500",
       "status": "ok",
-      "fetched": 38,
-      "kept": 38
+      "fetched": 39,
+      "kept": 39
     },
     {
       "categoryId": "react",
@@ -447,7 +447,7 @@
       "query": "topic:flutter",
       "status": "ok",
       "fetched": 100,
-      "kept": 65
+      "kept": 66
     },
     {
       "categoryId": "books-lists",
@@ -590,16 +590,16 @@
       "window": "new",
       "query": "topic:text-to-speech created:>2026-09-26 stars:>=50",
       "status": "ok",
-      "fetched": 83,
-      "kept": 83
+      "fetched": 84,
+      "kept": 84
     },
     {
       "categoryId": "tts",
       "window": "new",
       "query": "topic:tts created:>2026-09-26 stars:>=50",
       "status": "ok",
-      "fetched": 58,
-      "kept": 58
+      "fetched": 60,
+      "kept": 60
     },
     {
       "categoryId": "tts",
@@ -686,8 +686,8 @@
       "window": "new",
       "query": "topic:podcast created:>2026-09-26 stars:>=50",
       "status": "ok",
-      "fetched": 11,
-      "kept": 11
+      "fetched": 13,
+      "kept": 13
     },
     {
       "categoryId": "podcast",
@@ -846,8 +846,8 @@
       "window": "new",
       "query": "topic:llm-agent created:>2026-09-26 stars:>=50",
       "status": "ok",
-      "fetched": 29,
-      "kept": 29
+      "fetched": 30,
+      "kept": 30
     },
     {
       "categoryId": "agent-tools",
