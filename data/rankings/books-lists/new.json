@@ -1,7 +1,7 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-24T17:47:36.320Z",
+  "updatedAt": "2026-12-25T03:11:12.382Z",
   "totalFetched": 15,
   "items": [
     {
@@ -186,7 +186,7 @@
         "yalantis"
       ],
       "license": null,
-      "stars": 173,
+      "stars": 225,
       "forks": 0,
       "createdAt": "2026-12-22T23:46:31Z",
       "pushedAt": "2026-12-24T14:17:32Z",
@@ -386,7 +386,7 @@
       "stars": 51,
       "forks": 11,
       "createdAt": "2026-11-25T18:00:42Z",
-      "pushedAt": "2026-12-24T17:50:40Z",
+      "pushedAt": "2026-12-24T17:58:45Z",
       "archived": false,
       "rank": 13,
       "rankDelta": null,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:47:36.320Z",
+  "updatedAt": "2026-12-25T03:11:12.382Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -59,17 +59,17 @@
     },
     "php": {
       "total": 100,
-      "new": 41,
+      "new": 40,
       "active": 100
     },
     "ruby": {
       "total": 100,
-      "new": 14,
+      "new": 12,
       "active": 100
     },
     "dart": {
       "total": 100,
-      "new": 99,
+      "new": 96,
       "active": 100
     },
     "scala": {
@@ -80,7 +80,7 @@
     "zig": {
       "total": 100,
       "new": 27,
-      "active": 39
+      "active": 38
     },
     "react": {
       "total": 79
@@ -89,7 +89,7 @@
       "total": 82
     },
     "nextjs": {
-      "total": 84
+      "total": 85
     },
     "angular": {
       "total": 56
