@@ -1,8 +1,8 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-25T17:49:18.019Z",
-  "totalFetched": 15,
+  "updatedAt": "2026-12-26T03:05:47.218Z",
+  "totalFetched": 14,
   "items": [
     {
       "id": 1450160937,
@@ -16,7 +16,7 @@
         "ebook"
       ],
       "license": "GPL-3.0",
-      "stars": 479,
+      "stars": 480,
       "forks": 31,
       "createdAt": "2026-11-08T09:56:44Z",
       "pushedAt": "2026-12-25T10:29:27Z",
@@ -43,7 +43,7 @@
         "vue"
       ],
       "license": null,
-      "stars": 401,
+      "stars": 402,
       "forks": 21,
       "createdAt": "2026-10-14T17:21:42Z",
       "pushedAt": "2026-12-23T15:24:56Z",
@@ -147,51 +147,12 @@
         "yalantis"
       ],
       "license": null,
-      "stars": 265,
+      "stars": 275,
       "forks": 0,
       "createdAt": "2026-12-22T23:46:31Z",
       "pushedAt": "2026-12-24T14:17:32Z",
       "archived": false,
       "rank": 5,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
-      "id": 1390753642,
-      "fullName": "xiaodou-official/xiaodou-market",
-      "url": "https://github.com/xiaodou-official/xiaodou-market",
-      "description": "小豆集市｜数字商品交易平台、发卡平台、自动发卡、发卡网：发卡寄售、卡密平台、虚拟发卡、寄售网。24 小时发卡平台、卡密自动发货；虚拟商品寄售免费开店，买家免注册，支付宝、微信收款，持牌机构清算、次日中午前到账（含节假日）。Digital-goods marketplace with auto-delivery, digital-goods consignment, faka platform and a dropshipping supply square.",
-      "homepage": "https://xdjishi.cn/",
-      "language": null,
-      "topics": [
-        "alipay",
-        "auto-delivery",
-        "card-key",
-        "card-key-marketplace",
-        "china-payments",
-        "digital-goods-consignment",
-        "digital-marketplace",
-        "digital-templates",
-        "dropshipping",
-        "ebook",
-        "faka",
-        "faka-platform",
-        "knowledge-paid",
-        "marketplace",
-        "membership",
-        "reseller",
-        "software-license",
-        "virtual-card-code",
-        "virtual-goods",
-        "wechat-pay"
-      ],
-      "license": null,
-      "stars": 244,
-      "forks": 2,
-      "createdAt": "2026-09-27T12:06:01Z",
-      "pushedAt": "2026-11-20T12:48:52Z",
-      "archived": false,
-      "rank": 6,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -216,7 +177,7 @@
       "createdAt": "2026-11-27T02:01:45Z",
       "pushedAt": "2026-12-02T16:08:06Z",
       "archived": false,
-      "rank": 7,
+      "rank": 6,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -242,7 +203,7 @@
       "createdAt": "2026-12-08T20:11:22Z",
       "pushedAt": "2026-12-18T08:12:23Z",
       "archived": false,
-      "rank": 8,
+      "rank": 7,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -279,7 +240,7 @@
       "createdAt": "2026-10-03T13:36:54Z",
       "pushedAt": "2026-10-06T04:32:33Z",
       "archived": false,
-      "rank": 9,
+      "rank": 8,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -304,7 +265,7 @@
       "createdAt": "2026-10-22T14:00:11Z",
       "pushedAt": "2026-11-01T23:01:34Z",
       "archived": false,
-      "rank": 10,
+      "rank": 9,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -330,7 +291,7 @@
       "createdAt": "2026-11-04T04:47:27Z",
       "pushedAt": "2026-12-04T08:18:54Z",
       "archived": false,
-      "rank": 11,
+      "rank": 10,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -360,7 +321,7 @@
       "createdAt": "2026-12-07T06:43:27Z",
       "pushedAt": "2026-12-08T04:46:05Z",
       "archived": false,
-      "rank": 12,
+      "rank": 11,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -388,7 +349,7 @@
       "createdAt": "2026-11-25T18:00:42Z",
       "pushedAt": "2026-12-24T17:58:45Z",
       "archived": false,
-      "rank": 13,
+      "rank": 12,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -415,7 +376,7 @@
       "createdAt": "2026-10-13T06:28:05Z",
       "pushedAt": "2026-12-21T12:45:17Z",
       "archived": false,
-      "rank": 14,
+      "rank": 13,
       "rankDelta": null,
       "starsDelta": null
     }
