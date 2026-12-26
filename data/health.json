@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:05:47.218Z",
+  "updatedAt": "2026-12-26T16:52:44.066Z",
   "queries": [
     {
       "categoryId": "go",
@@ -542,16 +542,16 @@
       "window": "new",
       "query": "topic:epub created:>2026-09-27 stars:>=50",
       "status": "ok",
-      "fetched": 26,
-      "kept": 26
+      "fetched": 27,
+      "kept": 27
     },
     {
       "categoryId": "ebook-tools",
       "window": "new",
       "query": "topic:ebook-reader created:>2026-09-27 stars:>=50",
       "status": "ok",
-      "fetched": 11,
-      "kept": 11
+      "fetched": 13,
+      "kept": 13
     },
     {
       "categoryId": "ebook-tools",
@@ -590,16 +590,16 @@
       "window": "new",
       "query": "topic:text-to-speech created:>2026-09-27 stars:>=50",
       "status": "ok",
-      "fetched": 85,
-      "kept": 85
+      "fetched": 87,
+      "kept": 87
     },
     {
       "categoryId": "tts",
       "window": "new",
       "query": "topic:tts created:>2026-09-27 stars:>=50",
       "status": "ok",
-      "fetched": 59,
-      "kept": 59
+      "fetched": 61,
+      "kept": 61
     },
     {
       "categoryId": "tts",
@@ -646,8 +646,8 @@
       "window": "new",
       "query": "topic:dsp created:>2026-09-27 stars:>=50",
       "status": "ok",
-      "fetched": 22,
-      "kept": 22
+      "fetched": 23,
+      "kept": 23
     },
     {
       "categoryId": "audio-processing",
@@ -726,16 +726,16 @@
       "window": "new",
       "query": "topic:music-player created:>2026-09-27 stars:>=50",
       "status": "ok",
-      "fetched": 78,
-      "kept": 78
+      "fetched": 79,
+      "kept": 79
     },
     {
       "categoryId": "music",
       "window": "new",
       "query": "topic:spotify created:>2026-09-27 stars:>=50",
       "status": "ok",
-      "fetched": 34,
-      "kept": 34
+      "fetched": 35,
+      "kept": 35
     },
     {
       "categoryId": "mcp",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:05:47.218Z",
+  "updatedAt": "2026-12-26T16:52:44.066Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -112,7 +112,7 @@
     },
     "ebook-tools": {
       "total": 100,
-      "new": 31
+      "new": 33
     },
     "tts": {
       "total": 100,
@@ -120,7 +120,7 @@
     },
     "audio-processing": {
       "total": 100,
-      "new": 55
+      "new": 56
     },
     "podcast": {
       "total": 100,
@@ -128,7 +128,7 @@
     },
     "music": {
       "total": 100,
-      "new": 95
+      "new": 96
     },
     "mcp": {
       "total": 100,
