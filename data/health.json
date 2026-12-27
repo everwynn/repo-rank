@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:38:25.956Z",
+  "updatedAt": "2026-12-27T17:24:29.527Z",
   "queries": [
     {
       "categoryId": "go",
@@ -374,16 +374,16 @@
       "window": "new",
       "query": "language:Zig created:>2026-09-28 stars:>=50",
       "status": "ok",
-      "fetched": 25,
-      "kept": 25
+      "fetched": 26,
+      "kept": 26
     },
     {
       "categoryId": "zig",
       "window": "active",
       "query": "language:Zig pushed:>2026-12-20 stars:>=500",
       "status": "ok",
-      "fetched": 39,
-      "kept": 39
+      "fetched": 41,
+      "kept": 41
     },
     {
       "categoryId": "react",
@@ -510,8 +510,8 @@
       "window": "new",
       "query": "topic:ebook created:>2026-09-28 stars:>=50",
       "status": "ok",
-      "fetched": 8,
-      "kept": 8
+      "fetched": 10,
+      "kept": 10
     },
     {
       "categoryId": "ebook-tools",
@@ -542,8 +542,8 @@
       "window": "new",
       "query": "topic:epub created:>2026-09-28 stars:>=50",
       "status": "ok",
-      "fetched": 27,
-      "kept": 27
+      "fetched": 28,
+      "kept": 28
     },
     {
       "categoryId": "ebook-tools",
@@ -590,16 +590,16 @@
       "window": "new",
       "query": "topic:text-to-speech created:>2026-09-28 stars:>=50",
       "status": "ok",
-      "fetched": 85,
-      "kept": 85
+      "fetched": 86,
+      "kept": 86
     },
     {
       "categoryId": "tts",
       "window": "new",
       "query": "topic:tts created:>2026-09-28 stars:>=50",
       "status": "ok",
-      "fetched": 61,
-      "kept": 61
+      "fetched": 62,
+      "kept": 62
     },
     {
       "categoryId": "tts",
@@ -726,8 +726,8 @@
       "window": "new",
       "query": "topic:music-player created:>2026-09-28 stars:>=50",
       "status": "ok",
-      "fetched": 79,
-      "kept": 79
+      "fetched": 81,
+      "kept": 81
     },
     {
       "categoryId": "music",
