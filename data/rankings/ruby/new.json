@@ -1,7 +1,7 @@
 {
   "categoryId": "ruby",
   "window": "new",
-  "updatedAt": "2026-12-26T16:52:44.066Z",
+  "updatedAt": "2026-12-27T02:38:25.956Z",
   "totalFetched": 12,
   "items": [
     {
@@ -13,7 +13,7 @@
       "language": "Ruby",
       "topics": [],
       "license": null,
-      "stars": 441,
+      "stars": 442,
       "forks": 53,
       "createdAt": "2026-10-13T20:23:40Z",
       "pushedAt": "2026-12-07T15:59:49Z",
@@ -31,7 +31,7 @@
       "language": "Ruby",
       "topics": [],
       "license": "MIT",
-      "stars": 428,
+      "stars": 430,
       "forks": 89,
       "createdAt": "2026-11-04T02:25:54Z",
       "pushedAt": "2026-12-15T19:38:03Z",
@@ -90,7 +90,7 @@
       "stars": 186,
       "forks": 19,
       "createdAt": "2026-10-11T22:40:20Z",
-      "pushedAt": "2026-12-26T11:06:10Z",
+      "pushedAt": "2026-12-27T02:25:32Z",
       "archived": false,
       "rank": 4,
       "rankDelta": null,
@@ -116,7 +116,7 @@
         "ticketing-system"
       ],
       "license": "MIT",
-      "stars": 122,
+      "stars": 124,
       "forks": 1,
       "createdAt": "2026-11-18T05:17:49Z",
       "pushedAt": "2026-12-23T12:54:02Z",
@@ -199,7 +199,7 @@
         "xterm"
       ],
       "license": "MIT",
-      "stars": 68,
+      "stars": 69,
       "forks": 1,
       "createdAt": "2026-11-20T23:24:07Z",
       "pushedAt": "2026-12-25T09:34:16Z",

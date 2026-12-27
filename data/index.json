@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:52:44.066Z",
+  "updatedAt": "2026-12-27T02:38:25.956Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -59,7 +59,7 @@
     },
     "php": {
       "total": 100,
-      "new": 41,
+      "new": 45,
       "active": 100
     },
     "ruby": {
@@ -80,7 +80,7 @@
     "zig": {
       "total": 100,
       "new": 25,
-      "active": 38
+      "active": 39
     },
     "react": {
       "total": 79
@@ -128,7 +128,7 @@
     },
     "music": {
       "total": 100,
-      "new": 96
+      "new": 98
     },
     "mcp": {
       "total": 100,
