@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:53:02.851Z",
+  "updatedAt": "2026-12-28T21:32:55.646Z",
   "queries": [
     {
       "categoryId": "go",
@@ -278,8 +278,8 @@
       "window": "new",
       "query": "language:PHP created:>2026-09-29 stars:>=50",
       "status": "ok",
-      "fetched": 44,
-      "kept": 44
+      "fetched": 53,
+      "kept": 53
     },
     {
       "categoryId": "php",
@@ -358,8 +358,8 @@
       "window": "active",
       "query": "language:Scala pushed:>2026-12-21 stars:>=500",
       "status": "ok",
-      "fetched": 98,
-      "kept": 98
+      "fetched": 100,
+      "kept": 100
     },
     {
       "categoryId": "zig",
@@ -374,16 +374,16 @@
       "window": "new",
       "query": "language:Zig created:>2026-09-29 stars:>=50",
       "status": "ok",
-      "fetched": 26,
-      "kept": 26
+      "fetched": 27,
+      "kept": 27
     },
     {
       "categoryId": "zig",
       "window": "active",
       "query": "language:Zig pushed:>2026-12-21 stars:>=500",
       "status": "ok",
-      "fetched": 38,
-      "kept": 38
+      "fetched": 41,
+      "kept": 41
     },
     {
       "categoryId": "react",
@@ -670,8 +670,8 @@
       "window": "total",
       "query": "topic:podcast-client",
       "status": "ok",
-      "fetched": 76,
-      "kept": 76
+      "fetched": 77,
+      "kept": 77
     },
     {
       "categoryId": "podcast",
@@ -726,16 +726,16 @@
       "window": "new",
       "query": "topic:music-player created:>2026-09-29 stars:>=50",
       "status": "ok",
-      "fetched": 81,
-      "kept": 81
+      "fetched": 83,
+      "kept": 83
     },
     {
       "categoryId": "music",
       "window": "new",
       "query": "topic:spotify created:>2026-09-29 stars:>=50",
       "status": "ok",
-      "fetched": 37,
-      "kept": 37
+      "fetched": 38,
+      "kept": 38
     },
     {
       "categoryId": "mcp",
