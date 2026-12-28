@@ -1,8 +1,8 @@
 {
   "categoryId": "php",
   "window": "new",
-  "updatedAt": "2026-12-27T17:24:29.527Z",
-  "totalFetched": 45,
+  "updatedAt": "2026-12-28T02:53:02.851Z",
+  "totalFetched": 44,
   "items": [
     {
       "id": 1470430665,
@@ -19,7 +19,7 @@
         "freedomains"
       ],
       "license": null,
-      "stars": 2415,
+      "stars": 2421,
       "forks": 59,
       "createdAt": "2026-11-24T16:21:23Z",
       "pushedAt": "2026-12-23T12:48:18Z",
@@ -47,10 +47,10 @@
         "vps"
       ],
       "license": "AGPL-3.0",
-      "stars": 1464,
+      "stars": 1469,
       "forks": 156,
       "createdAt": "2026-11-09T00:47:33Z",
-      "pushedAt": "2026-12-27T17:21:45Z",
+      "pushedAt": "2026-12-27T22:12:27Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
@@ -65,7 +65,7 @@
       "language": "PHP",
       "topics": [],
       "license": "MIT",
-      "stars": 712,
+      "stars": 713,
       "forks": 280,
       "createdAt": "2026-10-15T09:14:32Z",
       "pushedAt": "2026-12-26T15:07:58Z",
@@ -83,7 +83,7 @@
       "language": "PHP",
       "topics": [],
       "license": "MIT",
-      "stars": 320,
+      "stars": 321,
       "forks": 121,
       "createdAt": "2026-11-02T09:19:12Z",
       "pushedAt": "2026-12-22T19:53:34Z",
@@ -227,7 +227,7 @@
         "ram"
       ],
       "license": "MIT",
-      "stars": 120,
+      "stars": 124,
       "forks": 12,
       "createdAt": "2026-10-28T08:42:06Z",
       "pushedAt": "2026-12-14T14:16:03Z",
@@ -337,24 +337,6 @@
       "starsDelta": null
     },
     {
-      "id": 1423027180,
-      "fullName": "Tsanyamra/ShallowSphinx",
-      "url": "https://github.com/Tsanyamra/ShallowSphinx",
-      "description": "Facilitates adaptive, decentralized data comprehension through scalable, self-configuring architecture real-time knowledge processing within a modular, distributed engine platform.",
-      "homepage": null,
-      "language": "PHP",
-      "topics": [],
-      "license": "MIT",
-      "stars": 116,
-      "forks": 0,
-      "createdAt": "2026-10-17T06:33:44Z",
-      "pushedAt": "2026-10-17T06:34:38Z",
-      "archived": false,
-      "rank": 15,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
       "id": 1423030302,
       "fullName": "MichaelMillerman/OutlineWave",
       "url": "https://github.com/MichaelMillerman/OutlineWave",
@@ -368,7 +350,7 @@
       "createdAt": "2026-10-17T06:38:21Z",
       "pushedAt": "2026-10-17T06:39:21Z",
       "archived": false,
-      "rank": 16,
+      "rank": 15,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -386,7 +368,7 @@
       "createdAt": "2026-10-17T06:34:56Z",
       "pushedAt": "2026-10-17T06:35:48Z",
       "archived": false,
-      "rank": 17,
+      "rank": 16,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -399,12 +381,12 @@
       "language": "PHP",
       "topics": [],
       "license": "MIT",
-      "stars": 113,
+      "stars": 114,
       "forks": 0,
       "createdAt": "2026-12-14T13:52:14Z",
       "pushedAt": "2026-12-14T13:53:00Z",
       "archived": false,
-      "rank": 18,
+      "rank": 17,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -417,12 +399,12 @@
       "language": "PHP",
       "topics": [],
       "license": "MIT",
-      "stars": 113,
+      "stars": 114,
       "forks": 0,
       "createdAt": "2026-12-14T10:19:02Z",
       "pushedAt": "2026-12-14T10:19:49Z",
       "archived": false,
-      "rank": 19,
+      "rank": 18,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -439,6 +421,24 @@
       "forks": 8,
       "createdAt": "2026-10-12T06:33:57Z",
       "pushedAt": "2026-10-15T08:45:09Z",
+      "archived": false,
+      "rank": 19,
+      "rankDelta": null,
+      "starsDelta": null
+    },
+    {
+      "id": 1469479696,
+      "fullName": "bhottu/cultiv-tiktok-ai-affiliate-platform",
+      "url": "https://github.com/bhottu/cultiv-tiktok-ai-affiliate-platform",
+      "description": "Cultiv TikTok AI Affiliate Platform (Cultiv Auto) is an AI-powered SaaS platform for TikTok Shop affiliate product research, product opportunity analysis, AI marketing content generation, vertical 9:16 video production, and creator-authorized affiliate workflow management.",
+      "homepage": null,
+      "language": "PHP",
+      "topics": [],
+      "license": "MIT",
+      "stars": 106,
+      "forks": 27,
+      "createdAt": "2026-11-24T00:47:44Z",
+      "pushedAt": "2026-11-25T09:44:07Z",
       "archived": false,
       "rank": 20,
       "rankDelta": null,
@@ -479,24 +479,6 @@
       "starsDelta": null
     },
     {
-      "id": 1469479696,
-      "fullName": "bhottu/cultiv-tiktok-ai-affiliate-platform",
-      "url": "https://github.com/bhottu/cultiv-tiktok-ai-affiliate-platform",
-      "description": "Cultiv TikTok AI Affiliate Platform (Cultiv Auto) is an AI-powered SaaS platform for TikTok Shop affiliate product research, product opportunity analysis, AI marketing content generation, vertical 9:16 video production, and creator-authorized affiliate workflow management.",
-      "homepage": null,
-      "language": "PHP",
-      "topics": [],
-      "license": "MIT",
-      "stars": 105,
-      "forks": 27,
-      "createdAt": "2026-11-24T00:47:44Z",
-      "pushedAt": "2026-11-25T09:44:07Z",
-      "archived": false,
-      "rank": 22,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
       "id": 1410622813,
       "fullName": "romeo19361/deathplanswitch",
       "url": "https://github.com/romeo19361/deathplanswitch",
@@ -510,7 +492,7 @@
       "createdAt": "2026-10-08T16:07:34Z",
       "pushedAt": "2026-10-20T15:32:20Z",
       "archived": false,
-      "rank": 23,
+      "rank": 22,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -533,7 +515,7 @@
       "createdAt": "2026-11-17T12:04:48Z",
       "pushedAt": "2026-12-16T12:17:41Z",
       "archived": false,
-      "rank": 24,
+      "rank": 23,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -551,7 +533,7 @@
       "createdAt": "2026-11-13T14:19:56Z",
       "pushedAt": "2026-11-30T17:51:09Z",
       "archived": false,
-      "rank": 25,
+      "rank": 24,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -569,7 +551,7 @@
       "createdAt": "2026-10-15T22:29:35Z",
       "pushedAt": "2026-11-28T11:49:47Z",
       "archived": false,
-      "rank": 26,
+      "rank": 25,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -587,7 +569,7 @@
       "createdAt": "2026-09-30T18:35:30Z",
       "pushedAt": "2026-12-17T16:48:31Z",
       "archived": false,
-      "rank": 27,
+      "rank": 26,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -608,9 +590,9 @@
       "stars": 84,
       "forks": 0,
       "createdAt": "2026-12-01T22:05:00Z",
-      "pushedAt": "2026-12-27T17:14:31Z",
+      "pushedAt": "2026-12-27T20:18:35Z",
       "archived": false,
-      "rank": 28,
+      "rank": 27,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -649,7 +631,7 @@
       "createdAt": "2026-12-11T08:46:44Z",
       "pushedAt": "2026-12-23T20:00:27Z",
       "archived": false,
-      "rank": 29,
+      "rank": 28,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -667,7 +649,7 @@
       "createdAt": "2026-10-03T10:39:11Z",
       "pushedAt": "2026-10-10T15:17:00Z",
       "archived": false,
-      "rank": 30,
+      "rank": 29,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -685,7 +667,7 @@
       "createdAt": "2026-12-12T00:49:25Z",
       "pushedAt": "2026-12-17T20:45:29Z",
       "archived": false,
-      "rank": 31,
+      "rank": 30,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -703,7 +685,7 @@
       "createdAt": "2026-12-07T13:10:57Z",
       "pushedAt": "2026-12-21T09:51:15Z",
       "archived": false,
-      "rank": 32,
+      "rank": 31,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -727,9 +709,9 @@
       "stars": 67,
       "forks": 0,
       "createdAt": "2026-10-11T22:19:28Z",
-      "pushedAt": "2026-12-27T17:22:48Z",
+      "pushedAt": "2026-12-28T01:32:26Z",
       "archived": false,
-      "rank": 33,
+      "rank": 32,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -766,9 +748,9 @@
       "stars": 59,
       "forks": 2,
       "createdAt": "2026-11-30T20:59:20Z",
-      "pushedAt": "2026-12-27T06:26:33Z",
+      "pushedAt": "2026-12-28T02:54:50Z",
       "archived": false,
-      "rank": 34,
+      "rank": 33,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -786,7 +768,7 @@
       "createdAt": "2026-10-20T15:30:34Z",
       "pushedAt": "2026-10-21T04:13:16Z",
       "archived": false,
-      "rank": 35,
+      "rank": 34,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -813,7 +795,7 @@
       "createdAt": "2026-11-06T10:44:21Z",
       "pushedAt": "2026-12-26T21:52:20Z",
       "archived": false,
-      "rank": 36,
+      "rank": 35,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -831,7 +813,7 @@
       "createdAt": "2026-12-08T08:30:40Z",
       "pushedAt": "2026-12-08T08:31:17Z",
       "archived": false,
-      "rank": 37,
+      "rank": 36,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -870,7 +852,7 @@
       "createdAt": "2026-10-15T12:11:31Z",
       "pushedAt": "2026-12-27T10:54:48Z",
       "archived": false,
-      "rank": 38,
+      "rank": 37,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -888,7 +870,7 @@
       "createdAt": "2026-12-08T08:39:33Z",
       "pushedAt": "2026-12-08T08:40:14Z",
       "archived": false,
-      "rank": 39,
+      "rank": 38,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -911,7 +893,7 @@
       "createdAt": "2026-10-29T07:42:45Z",
       "pushedAt": "2026-12-25T01:23:58Z",
       "archived": false,
-      "rank": 40,
+      "rank": 39,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -929,7 +911,7 @@
       "createdAt": "2026-12-03T12:51:19Z",
       "pushedAt": "2026-12-22T19:49:26Z",
       "archived": false,
-      "rank": 41,
+      "rank": 40,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -968,7 +950,7 @@
       "createdAt": "2026-10-15T13:49:17Z",
       "pushedAt": "2026-12-24T13:33:43Z",
       "archived": false,
-      "rank": 42,
+      "rank": 41,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -986,7 +968,7 @@
       "createdAt": "2026-12-08T09:15:22Z",
       "pushedAt": "2026-12-08T09:17:03Z",
       "archived": false,
-      "rank": 43,
+      "rank": 42,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -1004,7 +986,7 @@
       "createdAt": "2026-10-08T08:30:23Z",
       "pushedAt": "2026-12-27T13:06:59Z",
       "archived": false,
-      "rank": 44,
+      "rank": 43,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -1022,7 +1004,7 @@
       "createdAt": "2026-12-08T08:52:53Z",
       "pushedAt": "2026-12-08T08:53:35Z",
       "archived": false,
-      "rank": 45,
+      "rank": 44,
       "rankDelta": null,
       "starsDelta": null
     }

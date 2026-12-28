@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:24:29.527Z",
+  "updatedAt": "2026-12-28T02:53:02.851Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -59,12 +59,12 @@
     },
     "php": {
       "total": 100,
-      "new": 45,
+      "new": 44,
       "active": 100
     },
     "ruby": {
       "total": 100,
-      "new": 12,
+      "new": 13,
       "active": 100
     },
     "dart": {
@@ -75,12 +75,12 @@
     "scala": {
       "total": 100,
       "new": 1,
-      "active": 100
+      "active": 98
     },
     "zig": {
       "total": 100,
       "new": 26,
-      "active": 41
+      "active": 38
     },
     "react": {
       "total": 79
@@ -89,7 +89,7 @@
       "total": 82
     },
     "nextjs": {
-      "total": 85
+      "total": 84
     },
     "angular": {
       "total": 56
@@ -112,7 +112,7 @@
     },
     "ebook-tools": {
       "total": 100,
-      "new": 33
+      "new": 34
     },
     "tts": {
       "total": 100,
@@ -120,7 +120,7 @@
     },
     "audio-processing": {
       "total": 100,
-      "new": 56
+      "new": 57
     },
     "podcast": {
       "total": 100,
