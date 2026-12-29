@@ -1,8 +1,8 @@
 {
   "categoryId": "scala",
   "window": "new",
-  "updatedAt": "2026-12-29T04:40:02.557Z",
-  "totalFetched": 1,
+  "updatedAt": "2026-12-29T18:54:24.526Z",
+  "totalFetched": 2,
   "items": [
     {
       "id": 1426441603,
@@ -28,12 +28,38 @@
         "winecx"
       ],
       "license": "GPL-3.0",
-      "stars": 1236,
+      "stars": 1240,
       "forks": 173,
       "createdAt": "2026-10-20T03:13:58Z",
-      "pushedAt": "2026-12-29T04:03:35Z",
+      "pushedAt": "2026-12-29T18:30:01Z",
       "archived": false,
       "rank": 1,
+      "rankDelta": null,
+      "starsDelta": null
+    },
+    {
+      "id": 1478870159,
+      "fullName": "ghostdogpr/wiremap",
+      "url": "https://github.com/ghostdogpr/wiremap",
+      "description": "A map of your system and how it evolves, maintained by an agent",
+      "homepage": "https://ghostdogpr.github.io/wiremap/",
+      "language": "Scala",
+      "topics": [
+        "agent-skills",
+        "architecture",
+        "claude-code",
+        "cli",
+        "codex",
+        "scala",
+        "software-architecture"
+      ],
+      "license": "Apache-2.0",
+      "stars": 50,
+      "forks": 0,
+      "createdAt": "2026-12-01T05:53:23Z",
+      "pushedAt": "2026-12-29T07:30:08Z",
+      "archived": false,
+      "rank": 2,
       "rankDelta": null,
       "starsDelta": null
     }
