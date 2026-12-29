@@ -1,7 +1,7 @@
 {
   "categoryId": "scala",
   "window": "new",
-  "updatedAt": "2026-12-28T21:32:55.646Z",
+  "updatedAt": "2026-12-29T04:40:02.557Z",
   "totalFetched": 1,
   "items": [
     {
@@ -28,10 +28,10 @@
         "winecx"
       ],
       "license": "GPL-3.0",
-      "stars": 1235,
-      "forks": 172,
+      "stars": 1236,
+      "forks": 173,
       "createdAt": "2026-10-20T03:13:58Z",
-      "pushedAt": "2026-12-28T21:25:15Z",
+      "pushedAt": "2026-12-29T04:03:35Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,

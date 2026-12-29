@@ -1,30 +1,9 @@
 {
   "categoryId": "books-lists",
   "window": "new",
-  "updatedAt": "2026-12-28T21:32:55.646Z",
+  "updatedAt": "2026-12-29T04:40:02.557Z",
   "totalFetched": 16,
   "items": [
-    {
-      "id": 1450160937,
-      "fullName": "djyde/dalibre",
-      "url": "https://github.com/djyde/dalibre",
-      "description": "A lightweight Calibre alternative",
-      "homepage": "https://dalibre.randynamic.org",
-      "language": "Go",
-      "topics": [
-        "calibre",
-        "ebook"
-      ],
-      "license": "GPL-3.0",
-      "stars": 483,
-      "forks": 32,
-      "createdAt": "2026-11-08T09:56:44Z",
-      "pushedAt": "2026-12-28T11:28:07Z",
-      "archived": false,
-      "rank": 1,
-      "rankDelta": null,
-      "starsDelta": null
-    },
     {
       "id": 1507880728,
       "fullName": "commitsoft435/pieces-os",
@@ -55,10 +34,31 @@
         "yalantis"
       ],
       "license": null,
-      "stars": 479,
+      "stars": 487,
       "forks": 0,
       "createdAt": "2026-12-22T23:46:31Z",
       "pushedAt": "2026-12-28T12:09:29Z",
+      "archived": false,
+      "rank": 1,
+      "rankDelta": null,
+      "starsDelta": null
+    },
+    {
+      "id": 1450160937,
+      "fullName": "djyde/dalibre",
+      "url": "https://github.com/djyde/dalibre",
+      "description": "A lightweight Calibre alternative",
+      "homepage": "https://dalibre.randynamic.org",
+      "language": "Go",
+      "topics": [
+        "calibre",
+        "ebook"
+      ],
+      "license": "GPL-3.0",
+      "stars": 483,
+      "forks": 32,
+      "createdAt": "2026-11-08T09:56:44Z",
+      "pushedAt": "2026-12-28T11:28:07Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
@@ -94,7 +94,7 @@
         "webdav"
       ],
       "license": null,
-      "stars": 440,
+      "stars": 452,
       "forks": 0,
       "createdAt": "2026-12-15T22:49:17Z",
       "pushedAt": "2026-12-28T12:07:41Z",
@@ -186,10 +186,10 @@
         "webgl"
       ],
       "license": "MIT",
-      "stars": 218,
+      "stars": 231,
       "forks": 20,
       "createdAt": "2026-12-26T03:27:41Z",
-      "pushedAt": "2026-12-28T17:38:37Z",
+      "pushedAt": "2026-12-29T03:11:23Z",
       "archived": false,
       "rank": 6,
       "rankDelta": null,
