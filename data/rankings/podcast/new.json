@@ -1,8 +1,8 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-29T18:54:24.526Z",
-  "totalFetched": 13,
+  "updatedAt": "2026-12-30T03:33:33.570Z",
+  "totalFetched": 12,
   "items": [
     {
       "id": 1418226869,
@@ -34,7 +34,7 @@
         "udemy-alternative"
       ],
       "license": "MIT",
-      "stars": 764,
+      "stars": 763,
       "forks": 90,
       "createdAt": "2026-10-14T01:49:12Z",
       "pushedAt": "2026-12-10T19:51:27Z",
@@ -62,10 +62,10 @@
         "transcription"
       ],
       "license": "AGPL-3.0",
-      "stars": 618,
-      "forks": 109,
+      "stars": 632,
+      "forks": 113,
       "createdAt": "2026-12-11T08:50:51Z",
-      "pushedAt": "2026-12-29T18:52:02Z",
+      "pushedAt": "2026-12-30T03:37:52Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
@@ -156,35 +156,6 @@
       "starsDelta": null
     },
     {
-      "id": 1399936830,
-      "fullName": "shaikashfaaqhamja/rewatch",
-      "url": "https://github.com/shaikashfaaqhamja/rewatch",
-      "description": "Turn long videos into short captioned clips, locally. No API keys.",
-      "homepage": null,
-      "language": "Python",
-      "topics": [
-        "captions",
-        "cli",
-        "ffmpeg",
-        "highlight-detection",
-        "podcast",
-        "python",
-        "shorts",
-        "video",
-        "video-editing",
-        "whisper"
-      ],
-      "license": "MIT",
-      "stars": 97,
-      "forks": 0,
-      "createdAt": "2026-10-01T12:29:26Z",
-      "pushedAt": "2026-12-25T17:06:29Z",
-      "archived": false,
-      "rank": 6,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
       "id": 1460519280,
       "fullName": "aakashg/growth-podcast-transcripts",
       "url": "https://github.com/aakashg/growth-podcast-transcripts",
@@ -205,7 +176,7 @@
       "createdAt": "2026-11-16T20:17:27Z",
       "pushedAt": "2026-12-28T23:52:01Z",
       "archived": false,
-      "rank": 7,
+      "rank": 6,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -240,11 +211,11 @@
       ],
       "license": "MIT",
       "stars": 85,
-      "forks": 37,
+      "forks": 38,
       "createdAt": "2026-10-30T10:30:27Z",
       "pushedAt": "2026-11-11T17:15:46Z",
       "archived": false,
-      "rank": 8,
+      "rank": 7,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -273,12 +244,12 @@
         "voice-cloning"
       ],
       "license": "AGPL-3.0",
-      "stars": 82,
+      "stars": 83,
       "forks": 3,
       "createdAt": "2026-12-23T22:47:56Z",
       "pushedAt": "2026-12-29T02:42:57Z",
       "archived": false,
-      "rank": 9,
+      "rank": 8,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -315,9 +286,9 @@
       "stars": 79,
       "forks": 8,
       "createdAt": "2026-12-08T13:39:11Z",
-      "pushedAt": "2026-12-29T07:20:52Z",
+      "pushedAt": "2026-12-30T03:33:12Z",
       "archived": false,
-      "rank": 10,
+      "rank": 9,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -348,7 +319,7 @@
       "createdAt": "2026-11-12T09:55:17Z",
       "pushedAt": "2026-11-12T13:02:22Z",
       "archived": false,
-      "rank": 11,
+      "rank": 10,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -373,7 +344,7 @@
       "createdAt": "2026-10-28T04:03:05Z",
       "pushedAt": "2026-12-22T04:01:26Z",
       "archived": false,
-      "rank": 12,
+      "rank": 11,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -402,7 +373,7 @@
       "createdAt": "2026-10-09T08:33:03Z",
       "pushedAt": "2026-10-09T09:19:12Z",
       "archived": false,
-      "rank": 13,
+      "rank": 12,
       "rankDelta": null,
       "starsDelta": null
     }
