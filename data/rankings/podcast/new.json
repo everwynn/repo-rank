@@ -1,7 +1,7 @@
 {
   "categoryId": "podcast",
   "window": "new",
-  "updatedAt": "2026-12-30T18:30:06.925Z",
+  "updatedAt": "2026-12-31T03:43:52.504Z",
   "totalFetched": 12,
   "items": [
     {
@@ -62,10 +62,10 @@
         "transcription"
       ],
       "license": "AGPL-3.0",
-      "stars": 661,
-      "forks": 116,
+      "stars": 677,
+      "forks": 117,
       "createdAt": "2026-12-11T08:50:51Z",
-      "pushedAt": "2026-12-30T18:24:20Z",
+      "pushedAt": "2026-12-31T02:53:38Z",
       "archived": false,
       "rank": 2,
       "rankDelta": null,
@@ -205,10 +205,10 @@
         "voice-cloning"
       ],
       "license": "AGPL-3.0",
-      "stars": 89,
+      "stars": 91,
       "forks": 4,
       "createdAt": "2026-12-23T22:47:56Z",
-      "pushedAt": "2026-12-29T02:42:57Z",
+      "pushedAt": "2026-12-31T01:57:11Z",
       "archived": false,
       "rank": 7,
       "rankDelta": null,
@@ -245,7 +245,7 @@
       ],
       "license": "MIT",
       "stars": 86,
-      "forks": 39,
+      "forks": 40,
       "createdAt": "2026-10-30T10:30:27Z",
       "pushedAt": "2026-11-11T17:15:46Z",
       "archived": false,
@@ -286,7 +286,7 @@
       "stars": 79,
       "forks": 8,
       "createdAt": "2026-12-08T13:39:11Z",
-      "pushedAt": "2026-12-30T03:33:12Z",
+      "pushedAt": "2026-12-31T03:48:37Z",
       "archived": false,
       "rank": 9,
       "rankDelta": null,

@@ -1,8 +1,8 @@
 {
   "categoryId": "ruby",
   "window": "new",
-  "updatedAt": "2026-12-30T18:30:06.925Z",
-  "totalFetched": 13,
+  "updatedAt": "2026-12-31T03:43:52.504Z",
+  "totalFetched": 12,
   "items": [
     {
       "id": 1445066207,
@@ -14,7 +14,7 @@
       "topics": [],
       "license": "MIT",
       "stars": 462,
-      "forks": 96,
+      "forks": 97,
       "createdAt": "2026-11-04T02:25:54Z",
       "pushedAt": "2026-12-15T19:38:03Z",
       "archived": false,
@@ -31,7 +31,7 @@
       "language": "Ruby",
       "topics": [],
       "license": null,
-      "stars": 448,
+      "stars": 447,
       "forks": 52,
       "createdAt": "2026-10-13T20:23:40Z",
       "pushedAt": "2026-12-27T18:36:51Z",
@@ -88,9 +88,9 @@
       ],
       "license": "AGPL-3.0",
       "stars": 186,
-      "forks": 19,
+      "forks": 20,
       "createdAt": "2026-10-11T22:40:20Z",
-      "pushedAt": "2026-12-30T17:39:13Z",
+      "pushedAt": "2026-12-30T23:38:01Z",
       "archived": false,
       "rank": 4,
       "rankDelta": null,
@@ -116,7 +116,7 @@
         "ticketing-system"
       ],
       "license": "MIT",
-      "stars": 127,
+      "stars": 130,
       "forks": 0,
       "createdAt": "2026-11-18T05:17:49Z",
       "pushedAt": "2026-12-30T12:54:46Z",
@@ -155,7 +155,7 @@
         "ruby"
       ],
       "license": "MIT",
-      "stars": 74,
+      "stars": 75,
       "forks": 4,
       "createdAt": "2026-12-11T00:08:04Z",
       "pushedAt": "2026-12-24T22:54:16Z",
@@ -227,24 +227,6 @@
       "starsDelta": null
     },
     {
-      "id": 1402338491,
-      "fullName": "tools4imps/exhale-ruby",
-      "url": "https://github.com/tools4imps/exhale-ruby",
-      "description": "The contraction gate for Rails: no PR merges while the codebase holds duplication the Contract doesn't keep",
-      "homepage": "https://rubygems.org/gems/exhale",
-      "language": "Ruby",
-      "topics": [],
-      "license": "MIT",
-      "stars": 54,
-      "forks": 10,
-      "createdAt": "2026-10-02T20:45:13Z",
-      "pushedAt": "2026-10-07T15:20:23Z",
-      "archived": false,
-      "rank": 11,
-      "rankDelta": null,
-      "starsDelta": null
-    },
-    {
       "id": 1453991718,
       "fullName": "Hayato1031/asobi",
       "url": "https://github.com/Hayato1031/asobi",
@@ -271,7 +253,7 @@
       "createdAt": "2026-11-11T13:06:57Z",
       "pushedAt": "2026-12-30T12:11:37Z",
       "archived": false,
-      "rank": 12,
+      "rank": 11,
       "rankDelta": null,
       "starsDelta": null
     },
@@ -289,7 +271,7 @@
       "createdAt": "2026-11-19T21:27:22Z",
       "pushedAt": "2026-12-22T11:47:26Z",
       "archived": false,
-      "rank": 13,
+      "rank": 12,
       "rankDelta": null,
       "starsDelta": null
     }

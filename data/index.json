@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:30:06.925Z",
+  "updatedAt": "2026-12-31T03:43:52.504Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -64,7 +64,7 @@
     },
     "ruby": {
       "total": 100,
-      "new": 13,
+      "new": 12,
       "active": 100
     },
     "dart": {
@@ -75,12 +75,12 @@
     "scala": {
       "total": 100,
       "new": 2,
-      "active": 92
+      "active": 85
     },
     "zig": {
       "total": 100,
       "new": 28,
-      "active": 42
+      "active": 41
     },
     "react": {
       "total": 79
@@ -104,7 +104,7 @@
       "total": 84
     },
     "flutter": {
-      "total": 66
+      "total": 65
     },
     "books-lists": {
       "total": 100,
@@ -112,7 +112,7 @@
     },
     "ebook-tools": {
       "total": 100,
-      "new": 34
+      "new": 35
     },
     "tts": {
       "total": 100,
