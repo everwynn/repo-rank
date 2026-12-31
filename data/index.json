@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:43:52.504Z",
+  "updatedAt": "2026-12-31T18:51:06.184Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -64,7 +64,7 @@
     },
     "ruby": {
       "total": 100,
-      "new": 12,
+      "new": 13,
       "active": 100
     },
     "dart": {
@@ -75,12 +75,12 @@
     "scala": {
       "total": 100,
       "new": 2,
-      "active": 85
+      "active": 92
     },
     "zig": {
       "total": 100,
       "new": 28,
-      "active": 41
+      "active": 42
     },
     "react": {
       "total": 79
@@ -120,7 +120,7 @@
     },
     "audio-processing": {
       "total": 100,
-      "new": 45
+      "new": 47
     },
     "podcast": {
       "total": 100,
@@ -128,7 +128,7 @@
     },
     "music": {
       "total": 100,
-      "new": 99
+      "new": 100
     },
     "mcp": {
       "total": 100,

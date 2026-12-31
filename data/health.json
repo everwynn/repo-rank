@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:43:52.504Z",
+  "updatedAt": "2026-12-31T18:51:06.184Z",
   "queries": [
     {
       "categoryId": "go",
@@ -302,8 +302,8 @@
       "window": "new",
       "query": "language:Ruby created:>2026-10-02 stars:>=50",
       "status": "ok",
-      "fetched": 12,
-      "kept": 12
+      "fetched": 13,
+      "kept": 13
     },
     {
       "categoryId": "ruby",
@@ -358,8 +358,8 @@
       "window": "active",
       "query": "language:Scala pushed:>2026-12-24 stars:>=500",
       "status": "ok",
-      "fetched": 85,
-      "kept": 85
+      "fetched": 92,
+      "kept": 92
     },
     {
       "categoryId": "zig",
@@ -382,8 +382,8 @@
       "window": "active",
       "query": "language:Zig pushed:>2026-12-24 stars:>=500",
       "status": "ok",
-      "fetched": 41,
-      "kept": 41
+      "fetched": 42,
+      "kept": 42
     },
     {
       "categoryId": "react",
@@ -598,8 +598,8 @@
       "window": "new",
       "query": "topic:tts created:>2026-10-02 stars:>=50",
       "status": "ok",
-      "fetched": 59,
-      "kept": 59
+      "fetched": 60,
+      "kept": 60
     },
     {
       "categoryId": "tts",
@@ -646,8 +646,8 @@
       "window": "new",
       "query": "topic:dsp created:>2026-10-02 stars:>=50",
       "status": "ok",
-      "fetched": 20,
-      "kept": 20
+      "fetched": 22,
+      "kept": 22
     },
     {
       "categoryId": "audio-processing",
@@ -670,8 +670,8 @@
       "window": "total",
       "query": "topic:podcast-client",
       "status": "ok",
-      "fetched": 78,
-      "kept": 78
+      "fetched": 79,
+      "kept": 79
     },
     {
       "categoryId": "podcast",
@@ -726,8 +726,8 @@
       "window": "new",
       "query": "topic:music-player created:>2026-10-02 stars:>=50",
       "status": "ok",
-      "fetched": 81,
-      "kept": 81
+      "fetched": 82,
+      "kept": 82
     },
     {
       "categoryId": "music",
@@ -790,8 +790,8 @@
       "window": "new",
       "query": "topic:mcp-servers created:>2026-10-02 stars:>=50",
       "status": "ok",
-      "fetched": 6,
-      "kept": 6
+      "fetched": 7,
+      "kept": 7
     },
     {
       "categoryId": "mcp",
