@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:50:09.497Z",
+  "updatedAt": "2027-01-01T18:53:55.584Z",
   "queries": [
     {
       "categoryId": "go",
@@ -358,8 +358,8 @@
       "window": "active",
       "query": "language:Scala pushed:>2026-12-25 stars:>=500",
       "status": "ok",
-      "fetched": 91,
-      "kept": 91
+      "fetched": 94,
+      "kept": 94
     },
     {
       "categoryId": "zig",
@@ -382,8 +382,8 @@
       "window": "active",
       "query": "language:Zig pushed:>2026-12-25 stars:>=500",
       "status": "ok",
-      "fetched": 40,
-      "kept": 40
+      "fetched": 41,
+      "kept": 41
     },
     {
       "categoryId": "react",
@@ -510,8 +510,8 @@
       "window": "new",
       "query": "topic:ebook created:>2026-10-03 stars:>=50",
       "status": "ok",
-      "fetched": 9,
-      "kept": 9
+      "fetched": 10,
+      "kept": 10
     },
     {
       "categoryId": "ebook-tools",
@@ -542,8 +542,8 @@
       "window": "new",
       "query": "topic:epub created:>2026-10-03 stars:>=50",
       "status": "ok",
-      "fetched": 29,
-      "kept": 29
+      "fetched": 30,
+      "kept": 30
     },
     {
       "categoryId": "ebook-tools",
@@ -590,16 +590,16 @@
       "window": "new",
       "query": "topic:text-to-speech created:>2026-10-03 stars:>=50",
       "status": "ok",
-      "fetched": 85,
-      "kept": 85
+      "fetched": 88,
+      "kept": 88
     },
     {
       "categoryId": "tts",
       "window": "new",
       "query": "topic:tts created:>2026-10-03 stars:>=50",
       "status": "ok",
-      "fetched": 60,
-      "kept": 60
+      "fetched": 62,
+      "kept": 62
     },
     {
       "categoryId": "tts",
@@ -638,8 +638,8 @@
       "window": "new",
       "query": "topic:audio-processing created:>2026-10-03 stars:>=50",
       "status": "ok",
-      "fetched": 28,
-      "kept": 28
+      "fetched": 29,
+      "kept": 29
     },
     {
       "categoryId": "audio-processing",
@@ -726,16 +726,16 @@
       "window": "new",
       "query": "topic:music-player created:>2026-10-03 stars:>=50",
       "status": "ok",
-      "fetched": 81,
-      "kept": 81
+      "fetched": 84,
+      "kept": 84
     },
     {
       "categoryId": "music",
       "window": "new",
       "query": "topic:spotify created:>2026-10-03 stars:>=50",
       "status": "ok",
-      "fetched": 34,
-      "kept": 34
+      "fetched": 35,
+      "kept": 35
     },
     {
       "categoryId": "mcp",
@@ -846,8 +846,8 @@
       "window": "new",
       "query": "topic:llm-agent created:>2026-10-03 stars:>=50",
       "status": "ok",
-      "fetched": 27,
-      "kept": 27
+      "fetched": 28,
+      "kept": 28
     },
     {
       "categoryId": "agent-tools",
