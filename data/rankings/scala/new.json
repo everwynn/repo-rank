@@ -1,7 +1,7 @@
 {
   "categoryId": "scala",
   "window": "new",
-  "updatedAt": "2027-01-01T18:53:55.584Z",
+  "updatedAt": "2027-01-02T03:31:31.817Z",
   "totalFetched": 2,
   "items": [
     {
@@ -28,10 +28,10 @@
         "winecx"
       ],
       "license": "GPL-3.0",
-      "stars": 1256,
-      "forks": 176,
+      "stars": 1260,
+      "forks": 175,
       "createdAt": "2026-10-20T03:13:58Z",
-      "pushedAt": "2027-01-01T18:27:30Z",
+      "pushedAt": "2027-01-02T03:28:14Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,
@@ -54,7 +54,7 @@
         "software-architecture"
       ],
       "license": "Apache-2.0",
-      "stars": 52,
+      "stars": 53,
       "forks": 0,
       "createdAt": "2026-12-01T05:53:23Z",
       "pushedAt": "2026-12-30T04:51:18Z",

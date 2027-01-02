@@ -1,7 +1,7 @@
 {
   "categoryId": "podcast",
   "window": "total",
-  "updatedAt": "2027-01-01T18:53:55.584Z",
+  "updatedAt": "2027-01-02T03:31:31.817Z",
   "totalFetched": 279,
   "items": [
     {
@@ -32,10 +32,10 @@
         "typescript"
       ],
       "license": "MIT",
-      "stars": 88569,
-      "forks": 12696,
+      "stars": 88648,
+      "forks": 12701,
       "createdAt": "2025-05-07T02:50:19Z",
-      "pushedAt": "2027-01-01T14:21:25Z",
+      "pushedAt": "2027-01-02T03:34:10Z",
       "archived": false,
       "rank": 1,
       "rankDelta": null,
@@ -71,8 +71,8 @@
         "youtube-shorts"
       ],
       "license": "MIT",
-      "stars": 25851,
-      "forks": 3190,
+      "stars": 25863,
+      "forks": 3189,
       "createdAt": "2025-07-08T04:51:15Z",
       "pushedAt": "2027-01-01T16:50:18Z",
       "archived": false,
@@ -104,7 +104,7 @@
         "vector"
       ],
       "license": null,
-      "stars": 17967,
+      "stars": 17969,
       "forks": 1274,
       "createdAt": "2016-07-22T08:06:02Z",
       "pushedAt": "2024-07-04T18:17:39Z",
@@ -282,7 +282,7 @@
         "yt-dlp"
       ],
       "license": "MIT",
-      "stars": 4879,
+      "stars": 4881,
       "forks": 380,
       "createdAt": "2026-02-24T07:18:59Z",
       "pushedAt": "2027-01-01T10:24:40Z",
@@ -309,8 +309,8 @@
         "video-understanding"
       ],
       "license": "MIT",
-      "stars": 2287,
-      "forks": 281,
+      "stars": 2289,
+      "forks": 282,
       "createdAt": "2025-07-16T11:35:25Z",
       "pushedAt": "2027-01-01T11:33:15Z",
       "archived": false,
@@ -375,10 +375,10 @@
         "vite"
       ],
       "license": null,
-      "stars": 2102,
+      "stars": 2103,
       "forks": 320,
       "createdAt": "2025-08-31T16:17:31Z",
-      "pushedAt": "2027-01-01T17:39:57Z",
+      "pushedAt": "2027-01-02T03:36:22Z",
       "archived": false,
       "rank": 12,
       "rankDelta": null,
@@ -523,8 +523,8 @@
         "spotify-downloader"
       ],
       "license": "AGPL-3.0",
-      "stars": 1490,
-      "forks": 159,
+      "stars": 1495,
+      "forks": 160,
       "createdAt": "2025-02-05T11:31:59Z",
       "pushedAt": "2027-01-01T04:07:46Z",
       "archived": false,
@@ -552,7 +552,7 @@
         "voice-cloning"
       ],
       "license": "Apache-2.0",
-      "stars": 1442,
+      "stars": 1443,
       "forks": 141,
       "createdAt": "2025-06-17T06:32:14Z",
       "pushedAt": "2026-12-01T05:53:58Z",
@@ -868,7 +868,7 @@
         "yew"
       ],
       "license": "GPL-3.0",
-      "stars": 1161,
+      "stars": 1162,
       "forks": 109,
       "createdAt": "2022-09-03T02:39:09Z",
       "pushedAt": "2026-12-30T16:05:20Z",
@@ -1031,7 +1031,7 @@
         "udemy-alternative"
       ],
       "license": "MIT",
-      "stars": 765,
+      "stars": 766,
       "forks": 90,
       "createdAt": "2026-10-14T01:49:12Z",
       "pushedAt": "2026-12-10T19:51:27Z",
@@ -1116,8 +1116,8 @@
         "transcription"
       ],
       "license": "AGPL-3.0",
-      "stars": 715,
-      "forks": 125,
+      "stars": 717,
+      "forks": 126,
       "createdAt": "2026-12-11T08:50:51Z",
       "pushedAt": "2027-01-01T14:19:47Z",
       "archived": false,
@@ -1167,7 +1167,7 @@
         "podcast"
       ],
       "license": "MIT",
-      "stars": 705,
+      "stars": 707,
       "forks": 69,
       "createdAt": "2024-01-01T08:43:57Z",
       "pushedAt": "2027-01-01T15:26:17Z",
@@ -1206,7 +1206,7 @@
         "yolo"
       ],
       "license": "MIT",
-      "stars": 702,
+      "stars": 704,
       "forks": 257,
       "createdAt": "2026-04-04T02:34:25Z",
       "pushedAt": "2027-01-01T02:50:57Z",
@@ -1336,8 +1336,8 @@
         "podcasts"
       ],
       "license": "MIT",
-      "stars": 599,
-      "forks": 50,
+      "stars": 600,
+      "forks": 49,
       "createdAt": "2020-04-25T19:18:14Z",
       "pushedAt": "2026-12-30T22:57:05Z",
       "archived": false,
@@ -1473,8 +1473,8 @@
         "rust"
       ],
       "license": "Apache-2.0",
-      "stars": 539,
-      "forks": 48,
+      "stars": 541,
+      "forks": 47,
       "createdAt": "2023-02-18T19:58:40Z",
       "pushedAt": "2026-12-31T19:40:50Z",
       "archived": false,
@@ -1590,7 +1590,7 @@
         "software"
       ],
       "license": "CC0-1.0",
-      "stars": 485,
+      "stars": 486,
       "forks": 186,
       "createdAt": "2018-09-19T16:03:15Z",
       "pushedAt": "2026-12-30T19:09:41Z",
@@ -2016,7 +2016,7 @@
         "serverpod"
       ],
       "license": "Apache-2.0",
-      "stars": 336,
+      "stars": 337,
       "forks": 36,
       "createdAt": "2026-06-24T21:01:18Z",
       "pushedAt": "2026-12-27T19:37:20Z",
@@ -2106,7 +2106,7 @@
         "webservice"
       ],
       "license": "AGPL-3.0",
-      "stars": 314,
+      "stars": 315,
       "forks": 91,
       "createdAt": "2011-04-28T20:52:08Z",
       "pushedAt": "2026-12-27T13:59:05Z",
@@ -2334,7 +2334,7 @@
       ],
       "license": "AGPL-3.0",
       "stars": 289,
-      "forks": 48,
+      "forks": 47,
       "createdAt": "2019-01-01T22:50:31Z",
       "pushedAt": "2026-12-19T07:17:37Z",
       "archived": false,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:53:55.584Z",
+  "updatedAt": "2027-01-02T03:31:31.817Z",
   "timeZone": "Asia/Shanghai",
   "counts": {
     "go": {
@@ -75,12 +75,12 @@
     "scala": {
       "total": 100,
       "new": 2,
-      "active": 94
+      "active": 100
     },
     "zig": {
       "total": 100,
-      "new": 25,
-      "active": 41
+      "new": 24,
+      "active": 39
     },
     "react": {
       "total": 79
@@ -101,7 +101,7 @@
       "total": 79
     },
     "spring-boot": {
-      "total": 84
+      "total": 83
     },
     "flutter": {
       "total": 65
